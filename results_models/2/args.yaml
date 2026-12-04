@@ -1,6 +1,6 @@
 task: detect
 mode: train
-model: /content/drive/MyDrive/drowning_detectionDataset/runs/detector_yolo11n_v2/weights/last.pt
+model: /content/drive/MyDrive/AquaGuard/runs/detector_yolo11n_v2/weights/last.pt
 data: /content/dataset/data.yaml
 epochs: 100
 time: null
@@ -12,7 +12,7 @@ save_period: 5
 cache: false
 device: null
 workers: 2
-project: /content/drive/MyDrive/drowning_detectionDataset/runs
+project: /content/drive/MyDrive/AquaGuard/runs
 name: detector_yolo11n_v2
 exist_ok: true
 pretrained: true
@@ -24,7 +24,7 @@ single_cls: false
 rect: false
 cos_lr: false
 close_mosaic: 10
-resume: /content/drive/MyDrive/drowning_detectionDataset/runs/detector_yolo11n_v2/weights/last.pt
+resume: /content/drive/MyDrive/AquaGuard/runs/detector_yolo11n_v2/weights/last.pt
 amp: true
 fraction: 1.0
 profile: false
@@ -103,4 +103,4 @@ erasing: 0.4
 crop_fraction: 1.0
 cfg: null
 tracker: botsort.yaml
-save_dir: /content/drive/MyDrive/drowning_detectionDataset/runs/detector_yolo11n_v2
+save_dir: /content/drive/MyDrive/AquaGuard/runs/detector_yolo11n_v2

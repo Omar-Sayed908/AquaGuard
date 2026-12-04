@@ -1,6 +1,6 @@
 task: detect
 mode: train
-model: /content/drive/MyDrive/AquaGuard/exp_scratch_two_datasets/runs/yolo11n_scratch/weights/last.pt
+model: /content/drive/MyDrive/drowning_detectionDataset/runs/detector_yolo11n_v2/weights/last.pt
 data: /content/dataset/data.yaml
 epochs: 100
 time: null
@@ -12,8 +12,8 @@ save_period: 5
 cache: false
 device: null
 workers: 2
-project: /content/drive/MyDrive/AquaGuard/exp_scratch_two_datasets/runs
-name: yolo11n_scratch
+project: /content/drive/MyDrive/drowning_detectionDataset/runs
+name: detector_yolo11n_v2
 exist_ok: true
 pretrained: true
 optimizer: auto
@@ -22,9 +22,9 @@ seed: 42
 deterministic: true
 single_cls: false
 rect: false
-cos_lr: true
+cos_lr: false
 close_mosaic: 10
-resume: /content/drive/MyDrive/AquaGuard/exp_scratch_two_datasets/runs/yolo11n_scratch/weights/last.pt
+resume: /content/drive/MyDrive/drowning_detectionDataset/runs/detector_yolo11n_v2/weights/last.pt
 amp: true
 fraction: 1.0
 profile: false
@@ -74,7 +74,7 @@ lr0: 0.01
 lrf: 0.01
 momentum: 0.937
 weight_decay: 0.0005
-warmup_epochs: 3
+warmup_epochs: 3.0
 warmup_momentum: 0.8
 warmup_bias_lr: 0.0
 box: 7.5
@@ -103,4 +103,4 @@ erasing: 0.4
 crop_fraction: 1.0
 cfg: null
 tracker: botsort.yaml
-save_dir: /content/drive/MyDrive/AquaGuard/exp_scratch_two_datasets/runs/yolo11n_scratch
+save_dir: /content/drive/MyDrive/drowning_detectionDataset/runs/detector_yolo11n_v2
