@@ -1,0 +1,7 @@
+{
+  "fusion_mode": "class_only",
+  "class_conf_threshold": 0.5,
+  "alarm_hold_s": 3,
+  "telegram_mode": "Send to Telegram",
+  "config_hash": "0ea511010c4868af"
+}

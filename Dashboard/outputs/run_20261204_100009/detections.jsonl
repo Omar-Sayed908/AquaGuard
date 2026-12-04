@@ -1,0 +1,671 @@
+{"frame_index": 0, "video_time_s": 0.0, "detections": [{"track_id": 1, "cls": 0, "conf": 0.4959, "bbox_xyxy": [178.53, 691.29, 283.14, 808.16]}]}
+{"frame_index": 1, "video_time_s": 0.033, "detections": [{"track_id": 1, "cls": 0, "conf": 0.4222, "bbox_xyxy": [172.26, 686.7, 288.97, 817.05]}]}
+{"frame_index": 2, "video_time_s": 0.067, "detections": [{"track_id": 1, "cls": 0, "conf": 0.4608, "bbox_xyxy": [170.03, 689.39, 281.05, 813.99]}]}
+{"frame_index": 3, "video_time_s": 0.1, "detections": [{"track_id": 1, "cls": 0, "conf": 0.4275, "bbox_xyxy": [171.56, 696.04, 271.07, 808.32]}]}
+{"frame_index": 4, "video_time_s": 0.133, "detections": [{"track_id": 1, "cls": 0, "conf": 0.3844, "bbox_xyxy": [168.65, 698.86, 265.28, 808.56]}]}
+{"frame_index": 5, "video_time_s": 0.167, "detections": [{"track_id": 1, "cls": 0, "conf": 0.4363, "bbox_xyxy": [169.53, 702.02, 261.74, 807.48]}]}
+{"frame_index": 6, "video_time_s": 0.2, "detections": [{"track_id": 1, "cls": 0, "conf": 0.4652, "bbox_xyxy": [169.41, 704.99, 256.25, 804.97]}]}
+{"frame_index": 7, "video_time_s": 0.234, "detections": [{"track_id": 1, "cls": 0, "conf": 0.4848, "bbox_xyxy": [172.89, 709.01, 251.04, 798.69]}]}
+{"frame_index": 8, "video_time_s": 0.267, "detections": [{"track_id": 1, "cls": 0, "conf": 0.4048, "bbox_xyxy": [167.15, 708.97, 251.35, 805.66]}]}
+{"frame_index": 9, "video_time_s": 0.3, "detections": [{"track_id": 2, "cls": 1, "conf": 0.3838, "bbox_xyxy": [196.0, 853.32, 286.59, 952.23]}]}
+{"frame_index": 10, "video_time_s": 0.334, "detections": [{"track_id": 1, "cls": 0, "conf": 0.3142, "bbox_xyxy": [157.74, 715.51, 239.34, 806.95]}]}
+{"frame_index": 11, "video_time_s": 0.367, "detections": [{"track_id": 1, "cls": 0, "conf": 0.3152, "bbox_xyxy": [165.79, 719.21, 242.25, 804.36]}]}
+{"frame_index": 12, "video_time_s": 0.4, "detections": []}
+{"frame_index": 13, "video_time_s": 0.434, "detections": []}
+{"frame_index": 14, "video_time_s": 0.467, "detections": []}
+{"frame_index": 15, "video_time_s": 0.501, "detections": [{"track_id": 8, "cls": 0, "conf": 0.3891, "bbox_xyxy": [171.3, 714.67, 333.39, 813.73]}]}
+{"frame_index": 16, "video_time_s": 0.534, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5623, "bbox_xyxy": [175.0, 715.51, 333.74, 812.59]}]}
+{"frame_index": 17, "video_time_s": 0.567, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5398, "bbox_xyxy": [173.57, 719.1, 337.14, 819.38]}]}
+{"frame_index": 18, "video_time_s": 0.601, "detections": [{"track_id": 8, "cls": 0, "conf": 0.6044, "bbox_xyxy": [169.78, 720.3, 335.37, 822.08]}]}
+{"frame_index": 19, "video_time_s": 0.634, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5396, "bbox_xyxy": [161.25, 716.94, 333.18, 822.88]}]}
+{"frame_index": 20, "video_time_s": 0.667, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5405, "bbox_xyxy": [155.64, 712.95, 336.88, 825.35]}]}
+{"frame_index": 21, "video_time_s": 0.701, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5917, "bbox_xyxy": [158.31, 712.07, 338.23, 824.7]}]}
+{"frame_index": 22, "video_time_s": 0.734, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5939, "bbox_xyxy": [164.56, 710.95, 343.09, 823.76]}]}
+{"frame_index": 23, "video_time_s": 0.767, "detections": [{"track_id": 8, "cls": 0, "conf": 0.6636, "bbox_xyxy": [172.61, 710.92, 346.72, 821.33]}]}
+{"frame_index": 24, "video_time_s": 0.801, "detections": [{"track_id": 8, "cls": 0, "conf": 0.6566, "bbox_xyxy": [177.2, 712.02, 349.91, 821.46]}]}
+{"frame_index": 25, "video_time_s": 0.834, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5925, "bbox_xyxy": [180.14, 712.29, 355.2, 823.11]}]}
+{"frame_index": 26, "video_time_s": 0.868, "detections": [{"track_id": 8, "cls": 0, "conf": 0.6262, "bbox_xyxy": [183.12, 710.89, 363.47, 824.75]}]}
+{"frame_index": 27, "video_time_s": 0.901, "detections": [{"track_id": 8, "cls": 0, "conf": 0.546, "bbox_xyxy": [185.38, 709.12, 369.18, 824.73]}]}
+{"frame_index": 28, "video_time_s": 0.934, "detections": [{"track_id": 8, "cls": 0, "conf": 0.4232, "bbox_xyxy": [182.95, 703.84, 375.38, 825.44]}]}
+{"frame_index": 29, "video_time_s": 0.968, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5433, "bbox_xyxy": [176.07, 696.22, 379.72, 825.73]}, {"track_id": 2, "cls": 1, "conf": 0.2844, "bbox_xyxy": [197.45, 853.53, 288.09, 952.91]}]}
+{"frame_index": 30, "video_time_s": 1.001, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5273, "bbox_xyxy": [170.9, 695.23, 382.26, 829.78]}]}
+{"frame_index": 31, "video_time_s": 1.034, "detections": [{"track_id": 8, "cls": 0, "conf": 0.2839, "bbox_xyxy": [173.28, 692.03, 384.72, 826.1]}, {"track_id": 11, "cls": 0, "conf": 0.5542, "bbox_xyxy": [180.21, 691.52, 277.52, 820.44]}, {"track_id": 2, "cls": 1, "conf": 0.3195, "bbox_xyxy": [197.4, 854.38, 288.73, 955.28]}]}
+{"frame_index": 32, "video_time_s": 1.068, "detections": [{"track_id": 11, "cls": 0, "conf": 0.6411, "bbox_xyxy": [181.24, 691.03, 280.09, 821.78]}, {"track_id": 2, "cls": 1, "conf": 0.3476, "bbox_xyxy": [196.17, 855.78, 286.5, 956.24]}]}
+{"frame_index": 33, "video_time_s": 1.101, "detections": [{"track_id": 11, "cls": 0, "conf": 0.663, "bbox_xyxy": [173.92, 689.69, 274.09, 820.94]}, {"track_id": 2, "cls": 1, "conf": 0.2795, "bbox_xyxy": [193.8, 857.99, 282.3, 957.37]}, {"track_id": 8, "cls": 0, "conf": 0.5894, "bbox_xyxy": [114.28, 685.02, 329.93, 824.34]}]}
+{"frame_index": 34, "video_time_s": 1.134, "detections": [{"track_id": 11, "cls": 0, "conf": 0.6393, "bbox_xyxy": [167.85, 687.77, 271.69, 821.81]}, {"track_id": 2, "cls": 1, "conf": 0.3543, "bbox_xyxy": [192.54, 856.49, 281.12, 957.14]}]}
+{"frame_index": 35, "video_time_s": 1.168, "detections": [{"track_id": 11, "cls": 0, "conf": 0.6393, "bbox_xyxy": [165.31, 687.17, 271.62, 822.09]}, {"track_id": 2, "cls": 1, "conf": 0.3543, "bbox_xyxy": [192.34, 855.91, 280.44, 957.04]}]}
+{"frame_index": 36, "video_time_s": 1.201, "detections": [{"track_id": 11, "cls": 0, "conf": 0.677, "bbox_xyxy": [168.27, 690.1, 275.16, 824.05]}]}
+{"frame_index": 37, "video_time_s": 1.235, "detections": [{"track_id": 11, "cls": 0, "conf": 0.6474, "bbox_xyxy": [169.37, 691.83, 278.76, 827.28]}]}
+{"frame_index": 38, "video_time_s": 1.268, "detections": [{"track_id": 11, "cls": 0, "conf": 0.6594, "bbox_xyxy": [176.44, 691.8, 284.94, 823.74]}, {"track_id": 8, "cls": 0, "conf": 0.4138, "bbox_xyxy": [147.78, 689.19, 357.59, 826.87]}]}
+{"frame_index": 39, "video_time_s": 1.301, "detections": [{"track_id": 11, "cls": 0, "conf": 0.5394, "bbox_xyxy": [179.33, 691.6, 289.63, 822.84]}, {"track_id": 8, "cls": 0, "conf": 0.5925, "bbox_xyxy": [164.48, 690.6, 376.97, 828.5]}]}
+{"frame_index": 40, "video_time_s": 1.335, "detections": [{"track_id": 11, "cls": 0, "conf": 0.4657, "bbox_xyxy": [171.39, 691.29, 288.38, 825.7]}, {"track_id": 8, "cls": 0, "conf": 0.5856, "bbox_xyxy": [157.97, 690.96, 380.13, 832.78]}]}
+{"frame_index": 41, "video_time_s": 1.368, "detections": [{"track_id": 11, "cls": 0, "conf": 0.3109, "bbox_xyxy": [170.28, 691.39, 290.66, 824.84]}, {"track_id": 8, "cls": 0, "conf": 0.5383, "bbox_xyxy": [156.92, 690.91, 384.86, 835.26]}]}
+{"frame_index": 42, "video_time_s": 1.401, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5038, "bbox_xyxy": [151.15, 691.27, 390.25, 842.51]}]}
+{"frame_index": 43, "video_time_s": 1.435, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5103, "bbox_xyxy": [143.96, 692.12, 396.76, 852.6]}]}
+{"frame_index": 44, "video_time_s": 1.468, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5612, "bbox_xyxy": [143.82, 692.84, 397.24, 852.61]}]}
+{"frame_index": 45, "video_time_s": 1.502, "detections": [{"track_id": 8, "cls": 0, "conf": 0.5188, "bbox_xyxy": [149.98, 696.88, 388.96, 844.84]}]}
+{"frame_index": 46, "video_time_s": 1.535, "detections": [{"track_id": 8, "cls": 0, "conf": 0.4394, "bbox_xyxy": [156.63, 702.24, 390.83, 844.81]}]}
+{"frame_index": 47, "video_time_s": 1.568, "detections": [{"track_id": 8, "cls": 0, "conf": 0.3627, "bbox_xyxy": [168.02, 704.7, 387.51, 834.48]}, {"track_id": 2, "cls": 1, "conf": 0.3227, "bbox_xyxy": [191.45, 850.36, 281.35, 952.66]}]}
+{"frame_index": 48, "video_time_s": 1.602, "detections": [{"track_id": 8, "cls": 0, "conf": 0.3318, "bbox_xyxy": [177.85, 716.52, 386.93, 836.92]}, {"track_id": 11, "cls": 0, "conf": 0.35, "bbox_xyxy": [181.96, 721.7, 280.99, 822.09]}]}
+{"frame_index": 49, "video_time_s": 1.635, "detections": [{"track_id": 8, "cls": 0, "conf": 0.3236, "bbox_xyxy": [186.04, 723.29, 390.33, 837.93]}, {"track_id": 11, "cls": 0, "conf": 0.4063, "bbox_xyxy": [184.49, 723.67, 288.59, 823.49]}]}
+{"frame_index": 50, "video_time_s": 1.668, "detections": []}
+{"frame_index": 51, "video_time_s": 1.702, "detections": [{"track_id": 8, "cls": 0, "conf": 0.2651, "bbox_xyxy": [201.09, 724.68, 396.86, 831.76]}]}
+{"frame_index": 52, "video_time_s": 1.735, "detections": []}
+{"frame_index": 53, "video_time_s": 1.768, "detections": []}
+{"frame_index": 54, "video_time_s": 1.802, "detections": []}
+{"frame_index": 55, "video_time_s": 1.835, "detections": []}
+{"frame_index": 56, "video_time_s": 1.869, "detections": [{"track_id": 8, "cls": 0, "conf": 0.4473, "bbox_xyxy": [197.44, 692.36, 432.88, 822.0]}]}
+{"frame_index": 57, "video_time_s": 1.902, "detections": [{"track_id": 8, "cls": 0, "conf": 0.3718, "bbox_xyxy": [197.64, 685.88, 437.83, 818.96]}]}
+{"frame_index": 58, "video_time_s": 1.935, "detections": [{"track_id": 8, "cls": 0, "conf": 0.4419, "bbox_xyxy": [194.53, 680.39, 442.11, 819.07]}, {"track_id": 18, "cls": 0, "conf": 0.3312, "bbox_xyxy": [206.78, 670.8, 316.68, 806.24]}]}
+{"frame_index": 59, "video_time_s": 1.969, "detections": [{"track_id": 8, "cls": 0, "conf": 0.4653, "bbox_xyxy": [192.25, 676.6, 445.12, 820.15]}, {"track_id": 18, "cls": 0, "conf": 0.3883, "bbox_xyxy": [208.16, 670.22, 320.89, 809.15]}]}
+{"frame_index": 60, "video_time_s": 2.002, "detections": [{"track_id": 8, "cls": 0, "conf": 0.4825, "bbox_xyxy": [193.21, 675.67, 443.55, 819.25]}, {"track_id": 18, "cls": 0, "conf": 0.3609, "bbox_xyxy": [211.07, 671.04, 324.36, 810.4]}]}
+{"frame_index": 61, "video_time_s": 2.035, "detections": [{"track_id": 8, "cls": 0, "conf": 0.4619, "bbox_xyxy": [191.38, 674.93, 442.48, 820.98]}, {"track_id": 18, "cls": 0, "conf": 0.3434, "bbox_xyxy": [210.81, 667.47, 332.64, 817.14]}]}
+{"frame_index": 62, "video_time_s": 2.069, "detections": [{"track_id": 18, "cls": 0, "conf": 0.597, "bbox_xyxy": [232.64, 679.35, 345.38, 813.25]}]}
+{"frame_index": 63, "video_time_s": 2.102, "detections": [{"track_id": 18, "cls": 0, "conf": 0.625, "bbox_xyxy": [234.18, 688.32, 340.84, 810.88]}]}
+{"frame_index": 64, "video_time_s": 2.135, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6002, "bbox_xyxy": [233.75, 693.95, 334.0, 804.8]}]}
+{"frame_index": 65, "video_time_s": 2.169, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6345, "bbox_xyxy": [230.82, 698.92, 331.5, 806.61]}]}
+{"frame_index": 66, "video_time_s": 2.202, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6388, "bbox_xyxy": [231.44, 700.2, 334.46, 807.74]}]}
+{"frame_index": 67, "video_time_s": 2.236, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7161, "bbox_xyxy": [230.99, 699.93, 335.64, 806.54]}]}
+{"frame_index": 68, "video_time_s": 2.269, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7093, "bbox_xyxy": [230.04, 698.73, 338.36, 806.6]}]}
+{"frame_index": 69, "video_time_s": 2.302, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7278, "bbox_xyxy": [231.07, 698.93, 337.35, 801.6]}]}
+{"frame_index": 70, "video_time_s": 2.336, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7346, "bbox_xyxy": [228.79, 699.12, 340.2, 804.41]}]}
+{"frame_index": 71, "video_time_s": 2.369, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7456, "bbox_xyxy": [227.21, 698.75, 343.57, 806.61]}]}
+{"frame_index": 72, "video_time_s": 2.402, "detections": [{"track_id": 18, "cls": 0, "conf": 0.743, "bbox_xyxy": [224.76, 697.15, 347.23, 808.82]}]}
+{"frame_index": 73, "video_time_s": 2.436, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7387, "bbox_xyxy": [222.19, 696.62, 349.62, 811.12]}]}
+{"frame_index": 74, "video_time_s": 2.469, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7321, "bbox_xyxy": [220.2, 695.95, 351.34, 812.2]}]}
+{"frame_index": 75, "video_time_s": 2.502, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7268, "bbox_xyxy": [220.23, 696.95, 352.62, 812.97]}]}
+{"frame_index": 76, "video_time_s": 2.536, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7397, "bbox_xyxy": [223.35, 698.39, 352.5, 810.13]}]}
+{"frame_index": 77, "video_time_s": 2.569, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7344, "bbox_xyxy": [227.19, 699.96, 355.79, 810.24]}]}
+{"frame_index": 78, "video_time_s": 2.603, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7165, "bbox_xyxy": [228.68, 701.52, 358.09, 811.8]}]}
+{"frame_index": 79, "video_time_s": 2.636, "detections": [{"track_id": 18, "cls": 0, "conf": 0.717, "bbox_xyxy": [232.62, 702.8, 358.3, 808.84]}]}
+{"frame_index": 80, "video_time_s": 2.669, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6799, "bbox_xyxy": [235.3, 704.73, 359.25, 808.45]}]}
+{"frame_index": 81, "video_time_s": 2.703, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6671, "bbox_xyxy": [238.49, 708.37, 358.79, 808.09]}]}
+{"frame_index": 82, "video_time_s": 2.736, "detections": [{"track_id": 18, "cls": 0, "conf": 0.661, "bbox_xyxy": [241.14, 712.43, 356.6, 807.18]}]}
+{"frame_index": 83, "video_time_s": 2.769, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6385, "bbox_xyxy": [246.83, 716.17, 351.06, 800.17]}]}
+{"frame_index": 84, "video_time_s": 2.803, "detections": [{"track_id": 18, "cls": 0, "conf": 0.661, "bbox_xyxy": [250.23, 718.72, 349.93, 797.79]}]}
+{"frame_index": 85, "video_time_s": 2.836, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6808, "bbox_xyxy": [254.22, 723.11, 348.38, 796.45]}]}
+{"frame_index": 86, "video_time_s": 2.87, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6432, "bbox_xyxy": [255.79, 725.1, 348.54, 796.1]}]}
+{"frame_index": 87, "video_time_s": 2.903, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6444, "bbox_xyxy": [249.83, 724.31, 356.22, 805.96]}]}
+{"frame_index": 88, "video_time_s": 2.936, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6293, "bbox_xyxy": [246.8, 723.31, 360.96, 811.43]}]}
+{"frame_index": 89, "video_time_s": 2.97, "detections": [{"track_id": 18, "cls": 0, "conf": 0.5782, "bbox_xyxy": [246.53, 723.35, 363.19, 813.78]}]}
+{"frame_index": 90, "video_time_s": 3.003, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6199, "bbox_xyxy": [246.67, 723.56, 359.72, 811.58]}]}
+{"frame_index": 91, "video_time_s": 3.036, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6641, "bbox_xyxy": [247.57, 723.39, 352.14, 805.04]}]}
+{"frame_index": 92, "video_time_s": 3.07, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6438, "bbox_xyxy": [250.46, 720.25, 347.53, 796.24]}]}
+{"frame_index": 93, "video_time_s": 3.103, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4512, "bbox_xyxy": [247.61, 714.04, 352.02, 797.41]}]}
+{"frame_index": 94, "video_time_s": 3.136, "detections": [{"track_id": 18, "cls": 1, "conf": 0.4787, "bbox_xyxy": [244.86, 708.57, 353.09, 797.45]}]}
+{"frame_index": 95, "video_time_s": 3.17, "detections": [{"track_id": 18, "cls": 1, "conf": 0.3465, "bbox_xyxy": [246.92, 704.44, 353.39, 793.94]}]}
+{"frame_index": 96, "video_time_s": 3.203, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4965, "bbox_xyxy": [249.55, 700.52, 358.08, 793.11]}]}
+{"frame_index": 97, "video_time_s": 3.237, "detections": [{"track_id": 18, "cls": 0, "conf": 0.472, "bbox_xyxy": [248.99, 697.01, 360.77, 793.39]}]}
+{"frame_index": 98, "video_time_s": 3.27, "detections": [{"track_id": 18, "cls": 0, "conf": 0.5812, "bbox_xyxy": [247.21, 697.47, 357.42, 792.66]}]}
+{"frame_index": 99, "video_time_s": 3.303, "detections": [{"track_id": 18, "cls": 0, "conf": 0.603, "bbox_xyxy": [244.22, 699.65, 353.77, 793.63]}]}
+{"frame_index": 100, "video_time_s": 3.337, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6489, "bbox_xyxy": [245.47, 703.9, 350.12, 791.69]}]}
+{"frame_index": 101, "video_time_s": 3.37, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6789, "bbox_xyxy": [239.95, 708.16, 341.93, 791.58]}]}
+{"frame_index": 102, "video_time_s": 3.403, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6885, "bbox_xyxy": [231.47, 708.68, 339.43, 795.64]}]}
+{"frame_index": 103, "video_time_s": 3.437, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6713, "bbox_xyxy": [227.42, 708.23, 338.0, 795.39]}]}
+{"frame_index": 104, "video_time_s": 3.47, "detections": [{"track_id": 18, "cls": 0, "conf": 0.64, "bbox_xyxy": [217.28, 705.71, 341.97, 803.31]}]}
+{"frame_index": 105, "video_time_s": 3.504, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6448, "bbox_xyxy": [207.08, 704.68, 343.09, 811.0]}]}
+{"frame_index": 106, "video_time_s": 3.537, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6794, "bbox_xyxy": [194.92, 705.01, 335.88, 814.59]}]}
+{"frame_index": 107, "video_time_s": 3.57, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6781, "bbox_xyxy": [185.64, 705.42, 329.25, 816.29]}]}
+{"frame_index": 108, "video_time_s": 3.604, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6763, "bbox_xyxy": [180.2, 703.72, 325.58, 815.43]}]}
+{"frame_index": 109, "video_time_s": 3.637, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6686, "bbox_xyxy": [177.43, 707.59, 321.47, 817.33]}]}
+{"frame_index": 110, "video_time_s": 3.67, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6396, "bbox_xyxy": [173.35, 709.25, 318.73, 819.62]}]}
+{"frame_index": 111, "video_time_s": 3.704, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6719, "bbox_xyxy": [168.96, 710.96, 316.47, 822.23]}, {"track_id": 21, "cls": 0, "conf": 0.4146, "bbox_xyxy": [493.02, 0.0, 647.45, 274.52]}]}
+{"frame_index": 112, "video_time_s": 3.737, "detections": [{"track_id": 18, "cls": 0, "conf": 0.715, "bbox_xyxy": [169.07, 714.4, 311.85, 820.98]}]}
+{"frame_index": 113, "video_time_s": 3.77, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6981, "bbox_xyxy": [168.52, 716.42, 307.18, 818.86]}]}
+{"frame_index": 114, "video_time_s": 3.804, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6916, "bbox_xyxy": [167.69, 717.71, 301.68, 815.88]}]}
+{"frame_index": 115, "video_time_s": 3.837, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6698, "bbox_xyxy": [164.13, 718.72, 299.98, 818.38]}]}
+{"frame_index": 116, "video_time_s": 3.871, "detections": [{"track_id": 18, "cls": 0, "conf": 0.5967, "bbox_xyxy": [164.75, 720.74, 294.75, 815.83]}, {"track_id": 21, "cls": 0, "conf": 0.3614, "bbox_xyxy": [469.98, 0.05, 626.45, 279.84]}]}
+{"frame_index": 117, "video_time_s": 3.904, "detections": [{"track_id": 18, "cls": 0, "conf": 0.5682, "bbox_xyxy": [174.45, 722.51, 294.76, 808.65]}]}
+{"frame_index": 118, "video_time_s": 3.937, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4946, "bbox_xyxy": [180.76, 723.05, 297.82, 804.6]}]}
+{"frame_index": 119, "video_time_s": 3.971, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4936, "bbox_xyxy": [176.47, 720.31, 305.99, 809.64]}]}
+{"frame_index": 120, "video_time_s": 4.004, "detections": [{"track_id": 18, "cls": 1, "conf": 0.3814, "bbox_xyxy": [167.38, 716.36, 311.52, 816.32]}]}
+{"frame_index": 121, "video_time_s": 4.037, "detections": [{"track_id": 18, "cls": 1, "conf": 0.406, "bbox_xyxy": [163.17, 712.46, 310.57, 815.53]}]}
+{"frame_index": 122, "video_time_s": 4.071, "detections": [{"track_id": 18, "cls": 1, "conf": 0.4143, "bbox_xyxy": [154.41, 706.28, 306.95, 815.34]}, {"track_id": 21, "cls": 0, "conf": 0.4259, "bbox_xyxy": [435.95, 0.12, 592.73, 282.83]}]}
+{"frame_index": 123, "video_time_s": 4.104, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5373, "bbox_xyxy": [152.55, 702.81, 301.48, 811.18]}, {"track_id": 23, "cls": 1, "conf": 0.4725, "bbox_xyxy": [158.01, 702.14, 357.67, 808.18]}]}
+{"frame_index": 124, "video_time_s": 4.137, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5562, "bbox_xyxy": [146.36, 700.66, 299.7, 815.29]}, {"track_id": 23, "cls": 1, "conf": 0.5184, "bbox_xyxy": [154.85, 698.41, 369.08, 812.35]}]}
+{"frame_index": 125, "video_time_s": 4.171, "detections": [{"track_id": 18, "cls": 1, "conf": 0.4836, "bbox_xyxy": [148.87, 700.07, 295.83, 811.94]}, {"track_id": 23, "cls": 1, "conf": 0.4779, "bbox_xyxy": [159.11, 698.7, 366.06, 808.8]}]}
+{"frame_index": 126, "video_time_s": 4.204, "detections": [{"track_id": 18, "cls": 1, "conf": 0.4191, "bbox_xyxy": [151.0, 699.65, 297.85, 811.69]}, {"track_id": 23, "cls": 1, "conf": 0.458, "bbox_xyxy": [154.97, 700.12, 358.3, 808.66]}]}
+{"frame_index": 127, "video_time_s": 4.238, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5636, "bbox_xyxy": [155.7, 699.6, 299.75, 810.12]}]}
+{"frame_index": 128, "video_time_s": 4.271, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5768, "bbox_xyxy": [154.55, 699.96, 294.66, 808.91]}]}
+{"frame_index": 129, "video_time_s": 4.304, "detections": [{"track_id": 18, "cls": 1, "conf": 0.6284, "bbox_xyxy": [152.22, 699.94, 290.43, 808.92]}]}
+{"frame_index": 130, "video_time_s": 4.338, "detections": [{"track_id": 18, "cls": 1, "conf": 0.6016, "bbox_xyxy": [148.62, 700.25, 285.86, 809.71]}]}
+{"frame_index": 131, "video_time_s": 4.371, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5534, "bbox_xyxy": [146.84, 700.97, 281.92, 810.26]}]}
+{"frame_index": 132, "video_time_s": 4.404, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5184, "bbox_xyxy": [142.97, 701.6, 278.74, 813.27]}]}
+{"frame_index": 133, "video_time_s": 4.438, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4332, "bbox_xyxy": [141.09, 703.15, 273.76, 813.17]}]}
+{"frame_index": 134, "video_time_s": 4.471, "detections": [{"track_id": 18, "cls": 1, "conf": 0.409, "bbox_xyxy": [138.87, 709.59, 272.55, 822.22]}]}
+{"frame_index": 135, "video_time_s": 4.505, "detections": [{"track_id": 18, "cls": 1, "conf": 0.3811, "bbox_xyxy": [138.35, 716.87, 267.41, 826.52]}]}
+{"frame_index": 136, "video_time_s": 4.538, "detections": [{"track_id": 18, "cls": 1, "conf": 0.436, "bbox_xyxy": [141.37, 721.7, 264.75, 826.48]}, {"track_id": 26, "cls": 0, "conf": 0.3833, "bbox_xyxy": [143.06, 722.63, 259.79, 825.71]}]}
+{"frame_index": 137, "video_time_s": 4.571, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4318, "bbox_xyxy": [144.15, 727.1, 256.37, 821.07]}, {"track_id": 26, "cls": 1, "conf": 0.2869, "bbox_xyxy": [145.23, 727.39, 254.15, 823.37]}]}
+{"frame_index": 138, "video_time_s": 4.605, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4708, "bbox_xyxy": [144.25, 729.36, 254.43, 820.65]}]}
+{"frame_index": 139, "video_time_s": 4.638, "detections": [{"track_id": 18, "cls": 0, "conf": 0.539, "bbox_xyxy": [140.16, 730.92, 251.56, 822.34]}]}
+{"frame_index": 140, "video_time_s": 4.671, "detections": [{"track_id": 18, "cls": 0, "conf": 0.5338, "bbox_xyxy": [137.18, 730.76, 249.01, 821.53]}]}
+{"frame_index": 141, "video_time_s": 4.705, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6542, "bbox_xyxy": [132.54, 729.25, 246.09, 821.67]}]}
+{"frame_index": 142, "video_time_s": 4.738, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6043, "bbox_xyxy": [132.27, 727.11, 244.07, 817.96]}]}
+{"frame_index": 143, "video_time_s": 4.771, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6744, "bbox_xyxy": [133.97, 728.53, 243.18, 816.82]}]}
+{"frame_index": 144, "video_time_s": 4.805, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6878, "bbox_xyxy": [134.54, 729.65, 244.38, 818.52]}]}
+{"frame_index": 145, "video_time_s": 4.838, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6861, "bbox_xyxy": [135.15, 729.93, 244.65, 818.63]}]}
+{"frame_index": 146, "video_time_s": 4.872, "detections": [{"track_id": 18, "cls": 0, "conf": 0.698, "bbox_xyxy": [134.36, 729.49, 244.07, 818.62]}]}
+{"frame_index": 147, "video_time_s": 4.905, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7071, "bbox_xyxy": [132.26, 728.33, 245.25, 820.77]}]}
+{"frame_index": 148, "video_time_s": 4.938, "detections": [{"track_id": 18, "cls": 0, "conf": 0.693, "bbox_xyxy": [131.64, 729.49, 244.24, 821.92]}]}
+{"frame_index": 149, "video_time_s": 4.972, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6827, "bbox_xyxy": [132.09, 730.95, 240.51, 819.77]}]}
+{"frame_index": 150, "video_time_s": 5.005, "detections": [{"track_id": 18, "cls": 0, "conf": 0.7053, "bbox_xyxy": [128.6, 732.14, 240.76, 824.51]}]}
+{"frame_index": 151, "video_time_s": 5.038, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6943, "bbox_xyxy": [126.16, 732.46, 238.75, 825.23]}]}
+{"frame_index": 152, "video_time_s": 5.072, "detections": [{"track_id": 18, "cls": 0, "conf": 0.675, "bbox_xyxy": [125.55, 733.0, 237.75, 824.96]}]}
+{"frame_index": 153, "video_time_s": 5.105, "detections": [{"track_id": 18, "cls": 0, "conf": 0.651, "bbox_xyxy": [127.09, 732.96, 235.29, 821.08]}]}
+{"frame_index": 154, "video_time_s": 5.138, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6375, "bbox_xyxy": [128.82, 734.0, 233.21, 818.39]}]}
+{"frame_index": 155, "video_time_s": 5.172, "detections": [{"track_id": 18, "cls": 0, "conf": 0.6315, "bbox_xyxy": [127.17, 734.26, 231.42, 818.09]}]}
+{"frame_index": 156, "video_time_s": 5.205, "detections": [{"track_id": 18, "cls": 0, "conf": 0.5713, "bbox_xyxy": [129.86, 734.16, 239.15, 820.08]}]}
+{"frame_index": 157, "video_time_s": 5.239, "detections": [{"track_id": 18, "cls": 1, "conf": 0.372, "bbox_xyxy": [120.02, 733.73, 237.18, 825.88]}]}
+{"frame_index": 158, "video_time_s": 5.272, "detections": [{"track_id": 18, "cls": 1, "conf": 0.3607, "bbox_xyxy": [111.5, 733.81, 227.18, 825.38]}]}
+{"frame_index": 159, "video_time_s": 5.305, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5453, "bbox_xyxy": [118.15, 730.51, 237.39, 822.44]}]}
+{"frame_index": 160, "video_time_s": 5.339, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5678, "bbox_xyxy": [118.01, 728.75, 241.27, 821.44]}]}
+{"frame_index": 161, "video_time_s": 5.372, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5493, "bbox_xyxy": [113.93, 726.46, 245.92, 823.76]}]}
+{"frame_index": 162, "video_time_s": 5.405, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5583, "bbox_xyxy": [113.47, 724.38, 246.16, 819.73]}]}
+{"frame_index": 163, "video_time_s": 5.439, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5991, "bbox_xyxy": [104.25, 720.59, 242.95, 818.47]}]}
+{"frame_index": 164, "video_time_s": 5.472, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5565, "bbox_xyxy": [98.14, 719.03, 237.31, 815.68]}]}
+{"frame_index": 165, "video_time_s": 5.506, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5117, "bbox_xyxy": [87.23, 714.73, 232.23, 814.06]}]}
+{"frame_index": 166, "video_time_s": 5.539, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5903, "bbox_xyxy": [83.56, 713.63, 230.55, 812.65]}]}
+{"frame_index": 167, "video_time_s": 5.572, "detections": [{"track_id": 18, "cls": 1, "conf": 0.6062, "bbox_xyxy": [79.11, 717.2, 227.93, 815.46]}]}
+{"frame_index": 168, "video_time_s": 5.606, "detections": [{"track_id": 18, "cls": 1, "conf": 0.5539, "bbox_xyxy": [78.13, 721.68, 227.73, 818.47]}]}
+{"frame_index": 169, "video_time_s": 5.639, "detections": [{"track_id": 18, "cls": 1, "conf": 0.4349, "bbox_xyxy": [76.4, 725.51, 227.98, 821.35]}]}
+{"frame_index": 170, "video_time_s": 5.672, "detections": [{"track_id": 18, "cls": 1, "conf": 0.3905, "bbox_xyxy": [67.93, 733.85, 223.23, 830.47]}]}
+{"frame_index": 171, "video_time_s": 5.706, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4647, "bbox_xyxy": [49.55, 749.31, 198.21, 843.74]}]}
+{"frame_index": 172, "video_time_s": 5.739, "detections": [{"track_id": 18, "cls": 0, "conf": 0.4085, "bbox_xyxy": [47.54, 758.35, 191.18, 850.42]}]}
+{"frame_index": 173, "video_time_s": 5.772, "detections": [{"track_id": 18, "cls": 1, "conf": 0.3166, "bbox_xyxy": [53.59, 760.97, 189.88, 849.1]}]}
+{"frame_index": 174, "video_time_s": 5.806, "detections": [{"track_id": 18, "cls": 1, "conf": 0.443, "bbox_xyxy": [59.99, 763.76, 194.79, 852.27]}]}
+{"frame_index": 175, "video_time_s": 5.839, "detections": [{"track_id": 18, "cls": 1, "conf": 0.3648, "bbox_xyxy": [66.75, 762.58, 203.93, 853.85]}]}
+{"frame_index": 176, "video_time_s": 5.873, "detections": [{"track_id": 18, "cls": 1, "conf": 0.3581, "bbox_xyxy": [68.82, 762.44, 210.79, 858.13]}, {"track_id": 32, "cls": 0, "conf": 0.3455, "bbox_xyxy": [75.64, 760.62, 207.31, 858.31]}]}
+{"frame_index": 177, "video_time_s": 5.906, "detections": [{"track_id": 32, "cls": 0, "conf": 0.3332, "bbox_xyxy": [80.81, 760.52, 209.75, 856.32]}]}
+{"frame_index": 178, "video_time_s": 5.939, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3243, "bbox_xyxy": [86.35, 760.45, 215.37, 856.53]}, {"track_id": 18, "cls": 0, "conf": 0.2608, "bbox_xyxy": [71.21, 761.72, 218.18, 862.29]}]}
+{"frame_index": 179, "video_time_s": 5.973, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3368, "bbox_xyxy": [86.81, 761.09, 219.53, 860.19]}, {"track_id": 18, "cls": 0, "conf": 0.2661, "bbox_xyxy": [70.88, 761.64, 221.69, 866.0]}]}
+{"frame_index": 180, "video_time_s": 6.006, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3475, "bbox_xyxy": [90.72, 760.79, 226.33, 862.49]}]}
+{"frame_index": 181, "video_time_s": 6.039, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4077, "bbox_xyxy": [90.09, 759.48, 231.92, 866.04]}]}
+{"frame_index": 182, "video_time_s": 6.073, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5143, "bbox_xyxy": [97.28, 759.0, 240.0, 866.81]}]}
+{"frame_index": 183, "video_time_s": 6.106, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3787, "bbox_xyxy": [96.15, 757.47, 243.34, 869.0]}]}
+{"frame_index": 184, "video_time_s": 6.139, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4227, "bbox_xyxy": [113.64, 756.81, 249.27, 860.39]}]}
+{"frame_index": 185, "video_time_s": 6.173, "detections": [{"track_id": 32, "cls": 1, "conf": 0.511, "bbox_xyxy": [109.33, 752.08, 254.11, 864.44]}]}
+{"frame_index": 186, "video_time_s": 6.206, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4889, "bbox_xyxy": [109.36, 752.95, 253.27, 866.36]}]}
+{"frame_index": 187, "video_time_s": 6.24, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4437, "bbox_xyxy": [109.9, 752.24, 255.44, 866.9]}]}
+{"frame_index": 188, "video_time_s": 6.273, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4872, "bbox_xyxy": [115.83, 755.17, 254.06, 863.5]}]}
+{"frame_index": 189, "video_time_s": 6.306, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4225, "bbox_xyxy": [127.91, 750.94, 261.85, 857.48]}]}
+{"frame_index": 190, "video_time_s": 6.34, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3639, "bbox_xyxy": [136.79, 749.07, 260.09, 847.72]}]}
+{"frame_index": 191, "video_time_s": 6.373, "detections": [{"track_id": 32, "cls": 1, "conf": 0.375, "bbox_xyxy": [137.8, 744.84, 254.76, 838.4]}]}
+{"frame_index": 192, "video_time_s": 6.406, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4223, "bbox_xyxy": [128.51, 736.91, 257.39, 841.06]}]}
+{"frame_index": 193, "video_time_s": 6.44, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4223, "bbox_xyxy": [123.94, 728.29, 257.73, 837.89]}]}
+{"frame_index": 194, "video_time_s": 6.473, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5114, "bbox_xyxy": [119.63, 722.45, 259.32, 838.93]}]}
+{"frame_index": 195, "video_time_s": 6.506, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5718, "bbox_xyxy": [113.85, 717.23, 261.87, 842.97]}]}
+{"frame_index": 196, "video_time_s": 6.54, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4856, "bbox_xyxy": [112.85, 711.51, 264.15, 841.95]}]}
+{"frame_index": 197, "video_time_s": 6.573, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4989, "bbox_xyxy": [116.23, 707.45, 266.27, 837.97]}]}
+{"frame_index": 198, "video_time_s": 6.607, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4533, "bbox_xyxy": [123.06, 711.21, 267.48, 836.46]}]}
+{"frame_index": 199, "video_time_s": 6.64, "detections": []}
+{"frame_index": 200, "video_time_s": 6.673, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5057, "bbox_xyxy": [110.04, 720.51, 237.0, 834.11]}]}
+{"frame_index": 201, "video_time_s": 6.707, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4439, "bbox_xyxy": [103.41, 720.71, 223.38, 831.16]}]}
+{"frame_index": 202, "video_time_s": 6.74, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5033, "bbox_xyxy": [108.17, 724.53, 219.74, 829.93]}]}
+{"frame_index": 203, "video_time_s": 6.773, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3962, "bbox_xyxy": [113.13, 726.76, 211.21, 822.46]}]}
+{"frame_index": 204, "video_time_s": 6.807, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3586, "bbox_xyxy": [127.45, 729.63, 215.51, 814.83]}]}
+{"frame_index": 205, "video_time_s": 6.84, "detections": [{"track_id": 32, "cls": 0, "conf": 0.3054, "bbox_xyxy": [128.71, 734.16, 216.3, 818.12]}]}
+{"frame_index": 206, "video_time_s": 6.874, "detections": [{"track_id": 32, "cls": 0, "conf": 0.3604, "bbox_xyxy": [128.99, 733.56, 221.0, 819.81]}]}
+{"frame_index": 207, "video_time_s": 6.907, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3713, "bbox_xyxy": [129.81, 733.71, 227.33, 823.29]}]}
+{"frame_index": 208, "video_time_s": 6.94, "detections": [{"track_id": 32, "cls": 1, "conf": 0.381, "bbox_xyxy": [116.86, 727.26, 220.31, 821.95]}]}
+{"frame_index": 209, "video_time_s": 6.974, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4509, "bbox_xyxy": [107.74, 720.96, 219.52, 823.52]}]}
+{"frame_index": 210, "video_time_s": 7.007, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3249, "bbox_xyxy": [108.26, 720.88, 214.38, 817.26]}]}
+{"frame_index": 211, "video_time_s": 7.04, "detections": [{"track_id": 32, "cls": 1, "conf": 0.2765, "bbox_xyxy": [107.67, 719.93, 211.78, 813.65]}]}
+{"frame_index": 212, "video_time_s": 7.074, "detections": []}
+{"frame_index": 213, "video_time_s": 7.107, "detections": [{"track_id": 32, "cls": 0, "conf": 0.3133, "bbox_xyxy": [114.51, 724.17, 212.59, 811.84]}]}
+{"frame_index": 214, "video_time_s": 7.14, "detections": [{"track_id": 32, "cls": 0, "conf": 0.3969, "bbox_xyxy": [111.55, 724.32, 210.12, 812.44]}]}
+{"frame_index": 215, "video_time_s": 7.174, "detections": [{"track_id": 32, "cls": 0, "conf": 0.3305, "bbox_xyxy": [111.77, 722.69, 208.53, 809.99]}]}
+{"frame_index": 216, "video_time_s": 7.207, "detections": [{"track_id": 32, "cls": 0, "conf": 0.4164, "bbox_xyxy": [114.26, 716.7, 216.04, 808.52]}]}
+{"frame_index": 217, "video_time_s": 7.241, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4557, "bbox_xyxy": [107.51, 705.65, 223.53, 812.4]}]}
+{"frame_index": 218, "video_time_s": 7.274, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5401, "bbox_xyxy": [97.97, 692.07, 228.57, 815.18]}]}
+{"frame_index": 219, "video_time_s": 7.307, "detections": [{"track_id": 32, "cls": 1, "conf": 0.6026, "bbox_xyxy": [94.63, 687.38, 229.94, 819.38]}]}
+{"frame_index": 220, "video_time_s": 7.341, "detections": [{"track_id": 32, "cls": 1, "conf": 0.6286, "bbox_xyxy": [97.56, 687.91, 228.78, 819.82]}]}
+{"frame_index": 221, "video_time_s": 7.374, "detections": [{"track_id": 32, "cls": 1, "conf": 0.6081, "bbox_xyxy": [102.19, 692.45, 225.81, 819.76]}]}
+{"frame_index": 222, "video_time_s": 7.407, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5368, "bbox_xyxy": [111.43, 697.14, 223.32, 813.77]}]}
+{"frame_index": 223, "video_time_s": 7.441, "detections": [{"track_id": 32, "cls": 1, "conf": 0.447, "bbox_xyxy": [120.79, 711.49, 219.24, 813.12]}]}
+{"frame_index": 224, "video_time_s": 7.474, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4416, "bbox_xyxy": [122.03, 719.34, 212.7, 812.89]}]}
+{"frame_index": 225, "video_time_s": 7.508, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3926, "bbox_xyxy": [126.3, 725.22, 211.37, 811.84]}]}
+{"frame_index": 226, "video_time_s": 7.541, "detections": [{"track_id": 32, "cls": 1, "conf": 0.2958, "bbox_xyxy": [123.27, 718.03, 217.37, 814.52]}]}
+{"frame_index": 227, "video_time_s": 7.574, "detections": []}
+{"frame_index": 228, "video_time_s": 7.608, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3403, "bbox_xyxy": [124.2, 709.53, 215.36, 803.73]}]}
+{"frame_index": 229, "video_time_s": 7.641, "detections": []}
+{"frame_index": 230, "video_time_s": 7.674, "detections": []}
+{"frame_index": 231, "video_time_s": 7.708, "detections": []}
+{"frame_index": 232, "video_time_s": 7.741, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3468, "bbox_xyxy": [122.1, 707.49, 204.2, 794.8]}]}
+{"frame_index": 233, "video_time_s": 7.774, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3818, "bbox_xyxy": [122.02, 709.76, 205.45, 799.82]}]}
+{"frame_index": 234, "video_time_s": 7.808, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3443, "bbox_xyxy": [123.6, 708.9, 206.45, 798.12]}]}
+{"frame_index": 235, "video_time_s": 7.841, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3553, "bbox_xyxy": [126.76, 709.42, 210.45, 799.18]}]}
+{"frame_index": 236, "video_time_s": 7.875, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4583, "bbox_xyxy": [131.1, 703.81, 218.17, 797.09]}]}
+{"frame_index": 237, "video_time_s": 7.908, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5705, "bbox_xyxy": [124.84, 696.22, 224.5, 804.37]}]}
+{"frame_index": 238, "video_time_s": 7.941, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5278, "bbox_xyxy": [122.26, 692.3, 225.29, 805.9]}]}
+{"frame_index": 239, "video_time_s": 7.975, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4738, "bbox_xyxy": [122.15, 690.24, 223.85, 803.5]}]}
+{"frame_index": 240, "video_time_s": 8.008, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4665, "bbox_xyxy": [121.31, 692.98, 220.07, 802.19]}]}
+{"frame_index": 241, "video_time_s": 8.041, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5168, "bbox_xyxy": [120.63, 691.92, 219.88, 801.18]}]}
+{"frame_index": 242, "video_time_s": 8.075, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5178, "bbox_xyxy": [120.65, 693.54, 219.75, 802.21]}]}
+{"frame_index": 243, "video_time_s": 8.108, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4979, "bbox_xyxy": [122.05, 697.39, 217.39, 801.41]}]}
+{"frame_index": 244, "video_time_s": 8.141, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5222, "bbox_xyxy": [118.55, 694.26, 216.12, 800.8]}]}
+{"frame_index": 245, "video_time_s": 8.175, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5075, "bbox_xyxy": [116.15, 698.28, 214.53, 805.91]}]}
+{"frame_index": 246, "video_time_s": 8.208, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3876, "bbox_xyxy": [121.58, 701.19, 224.71, 815.05]}]}
+{"frame_index": 247, "video_time_s": 8.242, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4418, "bbox_xyxy": [127.34, 702.62, 228.44, 814.55]}]}
+{"frame_index": 248, "video_time_s": 8.275, "detections": [{"track_id": 32, "cls": 1, "conf": 0.2747, "bbox_xyxy": [130.31, 706.45, 227.64, 814.78]}]}
+{"frame_index": 249, "video_time_s": 8.308, "detections": [{"track_id": 32, "cls": 1, "conf": 0.2931, "bbox_xyxy": [134.78, 709.4, 232.6, 817.57]}]}
+{"frame_index": 250, "video_time_s": 8.342, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4427, "bbox_xyxy": [134.91, 707.84, 230.56, 812.97]}]}
+{"frame_index": 251, "video_time_s": 8.375, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5117, "bbox_xyxy": [133.08, 707.55, 231.63, 815.81]}]}
+{"frame_index": 252, "video_time_s": 8.408, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4807, "bbox_xyxy": [133.1, 707.92, 232.46, 817.28]}]}
+{"frame_index": 253, "video_time_s": 8.442, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4557, "bbox_xyxy": [136.5, 708.99, 236.89, 818.79]}]}
+{"frame_index": 254, "video_time_s": 8.475, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5231, "bbox_xyxy": [139.25, 711.48, 239.18, 819.8]}]}
+{"frame_index": 255, "video_time_s": 8.508, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5212, "bbox_xyxy": [143.98, 713.11, 245.22, 821.47]}]}
+{"frame_index": 256, "video_time_s": 8.542, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4582, "bbox_xyxy": [150.14, 716.6, 242.0, 812.61]}]}
+{"frame_index": 257, "video_time_s": 8.575, "detections": [{"track_id": 32, "cls": 1, "conf": 0.5056, "bbox_xyxy": [155.65, 721.55, 242.6, 810.15]}]}
+{"frame_index": 258, "video_time_s": 8.609, "detections": [{"track_id": 32, "cls": 1, "conf": 0.439, "bbox_xyxy": [157.63, 723.46, 249.24, 814.17]}]}
+{"frame_index": 259, "video_time_s": 8.642, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3585, "bbox_xyxy": [160.51, 722.33, 255.16, 812.37]}]}
+{"frame_index": 260, "video_time_s": 8.675, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4729, "bbox_xyxy": [159.16, 717.59, 260.33, 811.21]}]}
+{"frame_index": 261, "video_time_s": 8.709, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4352, "bbox_xyxy": [156.92, 713.22, 260.04, 807.16]}]}
+{"frame_index": 262, "video_time_s": 8.742, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3558, "bbox_xyxy": [157.55, 709.5, 260.53, 802.36]}]}
+{"frame_index": 263, "video_time_s": 8.775, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3081, "bbox_xyxy": [153.54, 703.81, 264.34, 803.0]}]}
+{"frame_index": 264, "video_time_s": 8.809, "detections": [{"track_id": 32, "cls": 1, "conf": 0.328, "bbox_xyxy": [150.1, 697.59, 273.05, 807.73]}]}
+{"frame_index": 265, "video_time_s": 8.842, "detections": [{"track_id": 32, "cls": 0, "conf": 0.3912, "bbox_xyxy": [154.67, 694.94, 278.93, 806.19]}]}
+{"frame_index": 266, "video_time_s": 8.876, "detections": [{"track_id": 32, "cls": 0, "conf": 0.3876, "bbox_xyxy": [158.64, 693.9, 282.48, 804.76]}, {"track_id": 56, "cls": 1, "conf": 0.3152, "bbox_xyxy": [159.55, 690.4, 279.24, 806.05]}]}
+{"frame_index": 267, "video_time_s": 8.909, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4393, "bbox_xyxy": [162.6, 691.44, 286.83, 802.53]}]}
+{"frame_index": 268, "video_time_s": 8.942, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4341, "bbox_xyxy": [168.84, 698.63, 284.54, 801.15]}]}
+{"frame_index": 269, "video_time_s": 8.976, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4496, "bbox_xyxy": [170.67, 704.74, 286.93, 806.02]}]}
+{"frame_index": 270, "video_time_s": 9.009, "detections": []}
+{"frame_index": 271, "video_time_s": 9.042, "detections": []}
+{"frame_index": 272, "video_time_s": 9.076, "detections": []}
+{"frame_index": 273, "video_time_s": 9.109, "detections": []}
+{"frame_index": 274, "video_time_s": 9.142, "detections": [{"track_id": 32, "cls": 1, "conf": 0.4159, "bbox_xyxy": [174.29, 721.14, 275.58, 807.38]}]}
+{"frame_index": 275, "video_time_s": 9.176, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3865, "bbox_xyxy": [167.31, 711.96, 282.31, 809.97]}]}
+{"frame_index": 276, "video_time_s": 9.209, "detections": [{"track_id": 32, "cls": 1, "conf": 0.3213, "bbox_xyxy": [168.96, 706.09, 281.34, 801.32]}]}
+{"frame_index": 277, "video_time_s": 9.243, "detections": [{"track_id": 32, "cls": 1, "conf": 0.2633, "bbox_xyxy": [166.77, 701.06, 283.56, 800.35]}]}
+{"frame_index": 278, "video_time_s": 9.276, "detections": []}
+{"frame_index": 279, "video_time_s": 9.309, "detections": []}
+{"frame_index": 280, "video_time_s": 9.343, "detections": []}
+{"frame_index": 281, "video_time_s": 9.376, "detections": []}
+{"frame_index": 282, "video_time_s": 9.409, "detections": []}
+{"frame_index": 283, "video_time_s": 9.443, "detections": []}
+{"frame_index": 284, "video_time_s": 9.476, "detections": []}
+{"frame_index": 285, "video_time_s": 9.51, "detections": []}
+{"frame_index": 286, "video_time_s": 9.543, "detections": []}
+{"frame_index": 287, "video_time_s": 9.576, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4539, "bbox_xyxy": [210.93, 699.97, 604.92, 999.28]}]}
+{"frame_index": 288, "video_time_s": 9.61, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5059, "bbox_xyxy": [231.88, 707.79, 635.47, 1013.13]}]}
+{"frame_index": 289, "video_time_s": 9.643, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3911, "bbox_xyxy": [204.99, 712.28, 604.98, 1014.3]}]}
+{"frame_index": 290, "video_time_s": 9.676, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4937, "bbox_xyxy": [200.68, 743.62, 540.55, 999.27]}]}
+{"frame_index": 291, "video_time_s": 9.71, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5981, "bbox_xyxy": [188.09, 747.05, 523.2, 998.66]}]}
+{"frame_index": 292, "video_time_s": 9.743, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6872, "bbox_xyxy": [185.53, 753.13, 518.41, 1002.34]}]}
+{"frame_index": 293, "video_time_s": 9.776, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6522, "bbox_xyxy": [184.0, 759.47, 503.68, 998.21]}]}
+{"frame_index": 294, "video_time_s": 9.81, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5987, "bbox_xyxy": [176.77, 745.8, 516.48, 999.17]}]}
+{"frame_index": 295, "video_time_s": 9.843, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4919, "bbox_xyxy": [155.44, 731.99, 517.52, 1004.5]}]}
+{"frame_index": 296, "video_time_s": 9.877, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5152, "bbox_xyxy": [160.62, 747.08, 506.69, 1009.8]}]}
+{"frame_index": 297, "video_time_s": 9.91, "detections": [{"track_id": 69, "cls": 0, "conf": 0.348, "bbox_xyxy": [161.78, 743.39, 504.07, 1007.23]}]}
+{"frame_index": 298, "video_time_s": 9.943, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4908, "bbox_xyxy": [181.63, 732.57, 518.81, 997.47]}]}
+{"frame_index": 299, "video_time_s": 9.977, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5023, "bbox_xyxy": [180.37, 713.73, 542.72, 1001.31]}]}
+{"frame_index": 300, "video_time_s": 10.01, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3706, "bbox_xyxy": [180.93, 710.48, 542.23, 1000.37]}]}
+{"frame_index": 301, "video_time_s": 10.043, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5377, "bbox_xyxy": [186.11, 725.11, 536.04, 1005.34]}]}
+{"frame_index": 302, "video_time_s": 10.077, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4501, "bbox_xyxy": [168.04, 709.36, 537.2, 1007.24]}]}
+{"frame_index": 303, "video_time_s": 10.11, "detections": [{"track_id": 69, "cls": 0, "conf": 0.414, "bbox_xyxy": [177.17, 747.58, 483.55, 995.63]}]}
+{"frame_index": 304, "video_time_s": 10.143, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4597, "bbox_xyxy": [174.92, 761.0, 450.94, 986.78]}]}
+{"frame_index": 305, "video_time_s": 10.177, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5725, "bbox_xyxy": [173.76, 753.05, 457.55, 989.02]}]}
+{"frame_index": 306, "video_time_s": 10.21, "detections": [{"track_id": 69, "cls": 1, "conf": 0.7052, "bbox_xyxy": [178.53, 739.59, 460.58, 976.91]}]}
+{"frame_index": 307, "video_time_s": 10.244, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6986, "bbox_xyxy": [173.86, 730.51, 460.05, 974.81]}]}
+{"frame_index": 308, "video_time_s": 10.277, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6996, "bbox_xyxy": [172.02, 716.63, 453.97, 961.39]}]}
+{"frame_index": 309, "video_time_s": 10.31, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6873, "bbox_xyxy": [168.54, 697.55, 462.74, 956.21]}]}
+{"frame_index": 310, "video_time_s": 10.344, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6289, "bbox_xyxy": [167.29, 690.54, 459.28, 948.8]}]}
+{"frame_index": 311, "video_time_s": 10.377, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5405, "bbox_xyxy": [169.94, 702.35, 453.35, 952.19]}]}
+{"frame_index": 312, "video_time_s": 10.41, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5097, "bbox_xyxy": [178.05, 717.62, 430.98, 936.77]}]}
+{"frame_index": 313, "video_time_s": 10.444, "detections": [{"track_id": 69, "cls": 0, "conf": 0.629, "bbox_xyxy": [187.13, 726.2, 426.33, 928.42]}]}
+{"frame_index": 314, "video_time_s": 10.477, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6038, "bbox_xyxy": [181.96, 727.51, 421.91, 927.89]}]}
+{"frame_index": 315, "video_time_s": 10.511, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4301, "bbox_xyxy": [165.27, 728.99, 440.93, 960.35]}]}
+{"frame_index": 316, "video_time_s": 10.544, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4472, "bbox_xyxy": [160.96, 733.89, 452.87, 981.72]}]}
+{"frame_index": 317, "video_time_s": 10.577, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4383, "bbox_xyxy": [162.8, 737.65, 458.55, 992.64]}, {"track_id": 78, "cls": 0, "conf": 0.4254, "bbox_xyxy": [172.1, 743.64, 457.49, 993.91]}]}
+{"frame_index": 318, "video_time_s": 10.611, "detections": []}
+{"frame_index": 319, "video_time_s": 10.644, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6364, "bbox_xyxy": [174.07, 749.02, 458.45, 998.01]}]}
+{"frame_index": 320, "video_time_s": 10.677, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4054, "bbox_xyxy": [183.47, 748.74, 467.86, 998.72]}]}
+{"frame_index": 321, "video_time_s": 10.711, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5928, "bbox_xyxy": [187.34, 743.88, 477.36, 999.34]}]}
+{"frame_index": 322, "video_time_s": 10.744, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5213, "bbox_xyxy": [177.89, 727.65, 477.59, 990.09]}]}
+{"frame_index": 323, "video_time_s": 10.777, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4384, "bbox_xyxy": [172.11, 717.77, 464.97, 970.25]}]}
+{"frame_index": 324, "video_time_s": 10.811, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3481, "bbox_xyxy": [172.89, 713.82, 450.28, 948.36]}]}
+{"frame_index": 325, "video_time_s": 10.844, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3426, "bbox_xyxy": [186.62, 720.94, 434.19, 925.53]}]}
+{"frame_index": 326, "video_time_s": 10.878, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4405, "bbox_xyxy": [189.81, 728.16, 427.58, 920.42]}]}
+{"frame_index": 327, "video_time_s": 10.911, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4191, "bbox_xyxy": [178.19, 712.06, 415.86, 902.15]}]}
+{"frame_index": 328, "video_time_s": 10.944, "detections": [{"track_id": 69, "cls": 1, "conf": 0.435, "bbox_xyxy": [170.24, 703.46, 406.99, 890.37]}]}
+{"frame_index": 329, "video_time_s": 10.978, "detections": [{"track_id": 69, "cls": 1, "conf": 0.451, "bbox_xyxy": [177.74, 724.23, 401.4, 894.97]}]}
+{"frame_index": 330, "video_time_s": 11.011, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4788, "bbox_xyxy": [163.54, 720.48, 407.0, 903.97]}]}
+{"frame_index": 331, "video_time_s": 11.044, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5207, "bbox_xyxy": [169.94, 723.35, 416.73, 904.21]}]}
+{"frame_index": 332, "video_time_s": 11.078, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6171, "bbox_xyxy": [150.7, 725.55, 436.93, 933.15]}]}
+{"frame_index": 333, "video_time_s": 11.111, "detections": [{"track_id": 69, "cls": 1, "conf": 0.453, "bbox_xyxy": [153.46, 733.11, 435.01, 933.26]}]}
+{"frame_index": 334, "video_time_s": 11.144, "detections": [{"track_id": 69, "cls": 1, "conf": 0.45, "bbox_xyxy": [156.1, 735.14, 443.29, 937.03]}]}
+{"frame_index": 335, "video_time_s": 11.178, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6172, "bbox_xyxy": [153.42, 731.6, 455.38, 943.78]}]}
+{"frame_index": 336, "video_time_s": 11.211, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5776, "bbox_xyxy": [155.62, 723.71, 464.48, 941.29]}]}
+{"frame_index": 337, "video_time_s": 11.245, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5535, "bbox_xyxy": [157.29, 716.52, 464.74, 933.59]}]}
+{"frame_index": 338, "video_time_s": 11.278, "detections": [{"track_id": 69, "cls": 1, "conf": 0.516, "bbox_xyxy": [154.42, 714.46, 460.57, 930.59]}]}
+{"frame_index": 339, "video_time_s": 11.311, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4734, "bbox_xyxy": [150.12, 701.98, 466.54, 924.01]}]}
+{"frame_index": 340, "video_time_s": 11.345, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4901, "bbox_xyxy": [144.74, 690.37, 472.69, 919.27]}]}
+{"frame_index": 341, "video_time_s": 11.378, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4867, "bbox_xyxy": [136.51, 702.71, 429.35, 906.63]}]}
+{"frame_index": 342, "video_time_s": 11.411, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4923, "bbox_xyxy": [130.08, 712.27, 414.59, 910.27]}]}
+{"frame_index": 343, "video_time_s": 11.445, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3624, "bbox_xyxy": [148.05, 721.82, 382.94, 880.89]}]}
+{"frame_index": 344, "video_time_s": 11.478, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4242, "bbox_xyxy": [141.52, 730.5, 384.27, 893.89]}]}
+{"frame_index": 345, "video_time_s": 11.511, "detections": [{"track_id": 69, "cls": 1, "conf": 0.563, "bbox_xyxy": [136.68, 731.6, 390.07, 901.91]}]}
+{"frame_index": 346, "video_time_s": 11.545, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5987, "bbox_xyxy": [128.78, 723.82, 399.3, 906.69]}]}
+{"frame_index": 347, "video_time_s": 11.578, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4944, "bbox_xyxy": [126.55, 713.11, 402.49, 900.33]}]}
+{"frame_index": 348, "video_time_s": 11.612, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4999, "bbox_xyxy": [130.1, 710.97, 399.12, 892.79]}]}
+{"frame_index": 349, "video_time_s": 11.645, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4278, "bbox_xyxy": [134.95, 713.63, 398.28, 890.6]}]}
+{"frame_index": 350, "video_time_s": 11.678, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4281, "bbox_xyxy": [129.28, 700.59, 406.96, 889.12]}]}
+{"frame_index": 351, "video_time_s": 11.712, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3835, "bbox_xyxy": [142.04, 703.92, 406.79, 883.99]}]}
+{"frame_index": 352, "video_time_s": 11.745, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4699, "bbox_xyxy": [144.41, 701.95, 405.26, 880.22]}]}
+{"frame_index": 353, "video_time_s": 11.778, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5311, "bbox_xyxy": [150.68, 698.64, 406.56, 874.54]}]}
+{"frame_index": 354, "video_time_s": 11.812, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3642, "bbox_xyxy": [153.91, 697.86, 413.02, 877.21]}]}
+{"frame_index": 355, "video_time_s": 11.845, "detections": [{"track_id": 69, "cls": 1, "conf": 0.2848, "bbox_xyxy": [168.23, 691.8, 419.0, 866.24]}]}
+{"frame_index": 356, "video_time_s": 11.879, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3855, "bbox_xyxy": [170.68, 682.86, 427.51, 863.18]}]}
+{"frame_index": 357, "video_time_s": 11.912, "detections": [{"track_id": 69, "cls": 1, "conf": 0.397, "bbox_xyxy": [182.87, 681.45, 426.07, 850.95]}]}
+{"frame_index": 358, "video_time_s": 11.945, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3413, "bbox_xyxy": [184.57, 689.93, 414.78, 849.48]}]}
+{"frame_index": 359, "video_time_s": 11.979, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3797, "bbox_xyxy": [181.65, 693.73, 408.31, 849.36]}]}
+{"frame_index": 360, "video_time_s": 12.012, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6001, "bbox_xyxy": [174.9, 696.53, 407.7, 855.08]}]}
+{"frame_index": 361, "video_time_s": 12.045, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5931, "bbox_xyxy": [168.43, 692.67, 414.17, 859.24]}]}
+{"frame_index": 362, "video_time_s": 12.079, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6, "bbox_xyxy": [171.99, 694.77, 410.63, 854.38]}]}
+{"frame_index": 363, "video_time_s": 12.112, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6042, "bbox_xyxy": [172.55, 699.16, 410.17, 857.03]}]}
+{"frame_index": 364, "video_time_s": 12.145, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5884, "bbox_xyxy": [178.57, 701.51, 415.53, 857.69]}]}
+{"frame_index": 365, "video_time_s": 12.179, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5408, "bbox_xyxy": [183.43, 704.55, 413.84, 854.58]}]}
+{"frame_index": 366, "video_time_s": 12.212, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4709, "bbox_xyxy": [187.94, 707.28, 415.66, 854.94]}]}
+{"frame_index": 367, "video_time_s": 12.246, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4279, "bbox_xyxy": [188.73, 702.86, 422.23, 855.96]}]}
+{"frame_index": 368, "video_time_s": 12.279, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4815, "bbox_xyxy": [183.59, 691.38, 426.42, 853.21]}]}
+{"frame_index": 369, "video_time_s": 12.312, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4893, "bbox_xyxy": [179.37, 680.67, 428.62, 850.23]}]}
+{"frame_index": 370, "video_time_s": 12.346, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4713, "bbox_xyxy": [167.32, 678.41, 427.18, 858.24]}]}
+{"frame_index": 371, "video_time_s": 12.379, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5044, "bbox_xyxy": [155.65, 685.36, 413.68, 864.39]}]}
+{"frame_index": 372, "video_time_s": 12.412, "detections": [{"track_id": 69, "cls": 1, "conf": 0.2629, "bbox_xyxy": [156.13, 679.2, 414.88, 859.78]}]}
+{"frame_index": 373, "video_time_s": 12.446, "detections": [{"track_id": 69, "cls": 0, "conf": 0.295, "bbox_xyxy": [164.75, 679.4, 407.69, 848.29]}]}
+{"frame_index": 374, "video_time_s": 12.479, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3405, "bbox_xyxy": [159.22, 667.92, 410.75, 842.47]}, {"track_id": 97, "cls": 0, "conf": 0.3827, "bbox_xyxy": [192.46, 671.95, 416.9, 817.29]}]}
+{"frame_index": 375, "video_time_s": 12.513, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3732, "bbox_xyxy": [156.05, 658.51, 421.54, 842.66]}, {"track_id": 97, "cls": 0, "conf": 0.2897, "bbox_xyxy": [190.57, 671.53, 419.97, 820.23]}]}
+{"frame_index": 376, "video_time_s": 12.546, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4242, "bbox_xyxy": [166.95, 657.19, 428.41, 838.92]}]}
+{"frame_index": 377, "video_time_s": 12.579, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3376, "bbox_xyxy": [175.72, 657.65, 431.53, 834.51]}]}
+{"frame_index": 378, "video_time_s": 12.613, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4823, "bbox_xyxy": [193.67, 654.05, 445.86, 827.04]}, {"track_id": 97, "cls": 0, "conf": 0.3303, "bbox_xyxy": [205.41, 666.65, 424.76, 808.6]}]}
+{"frame_index": 379, "video_time_s": 12.646, "detections": [{"track_id": 97, "cls": 0, "conf": 0.5898, "bbox_xyxy": [199.49, 643.41, 447.66, 805.43]}]}
+{"frame_index": 380, "video_time_s": 12.679, "detections": [{"track_id": 97, "cls": 0, "conf": 0.6017, "bbox_xyxy": [199.21, 628.46, 451.36, 794.64]}]}
+{"frame_index": 381, "video_time_s": 12.713, "detections": [{"track_id": 97, "cls": 0, "conf": 0.4984, "bbox_xyxy": [192.52, 621.12, 456.13, 797.53]}]}
+{"frame_index": 382, "video_time_s": 12.746, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3143, "bbox_xyxy": [197.69, 631.72, 441.13, 801.05]}]}
+{"frame_index": 383, "video_time_s": 12.779, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5395, "bbox_xyxy": [198.41, 633.31, 431.59, 795.77]}]}
+{"frame_index": 384, "video_time_s": 12.813, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6184, "bbox_xyxy": [191.39, 620.69, 431.64, 790.37]}]}
+{"frame_index": 385, "video_time_s": 12.846, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6038, "bbox_xyxy": [184.73, 611.94, 435.17, 791.42]}]}
+{"frame_index": 386, "video_time_s": 12.88, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4336, "bbox_xyxy": [184.21, 610.95, 426.86, 784.51]}]}
+{"frame_index": 387, "video_time_s": 12.913, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6582, "bbox_xyxy": [186.13, 623.85, 411.92, 782.28]}]}
+{"frame_index": 388, "video_time_s": 12.946, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6854, "bbox_xyxy": [181.44, 627.6, 403.7, 780.15]}]}
+{"frame_index": 389, "video_time_s": 12.98, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6825, "bbox_xyxy": [176.04, 629.52, 397.56, 778.0]}]}
+{"frame_index": 390, "video_time_s": 13.013, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6883, "bbox_xyxy": [169.68, 629.44, 396.19, 777.97]}]}
+{"frame_index": 391, "video_time_s": 13.046, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6818, "bbox_xyxy": [160.08, 627.78, 398.1, 780.9]}]}
+{"frame_index": 392, "video_time_s": 13.08, "detections": [{"track_id": 69, "cls": 0, "conf": 0.7059, "bbox_xyxy": [156.23, 626.64, 397.18, 778.34]}]}
+{"frame_index": 393, "video_time_s": 13.113, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6896, "bbox_xyxy": [155.64, 627.09, 394.71, 774.44]}]}
+{"frame_index": 394, "video_time_s": 13.146, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6758, "bbox_xyxy": [156.49, 627.15, 394.7, 770.78]}]}
+{"frame_index": 395, "video_time_s": 13.18, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6523, "bbox_xyxy": [155.96, 626.02, 386.03, 761.57]}]}
+{"frame_index": 396, "video_time_s": 13.213, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6412, "bbox_xyxy": [146.65, 618.99, 381.3, 755.28]}]}
+{"frame_index": 397, "video_time_s": 13.247, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5979, "bbox_xyxy": [149.38, 617.81, 391.79, 755.36]}]}
+{"frame_index": 398, "video_time_s": 13.28, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6264, "bbox_xyxy": [148.21, 614.63, 399.98, 754.37]}]}
+{"frame_index": 399, "video_time_s": 13.313, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6336, "bbox_xyxy": [150.86, 615.63, 400.37, 750.88]}]}
+{"frame_index": 400, "video_time_s": 13.347, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6681, "bbox_xyxy": [146.97, 607.94, 407.43, 746.74]}]}
+{"frame_index": 401, "video_time_s": 13.38, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6265, "bbox_xyxy": [142.45, 604.91, 418.85, 751.13]}]}
+{"frame_index": 402, "video_time_s": 13.413, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6446, "bbox_xyxy": [144.13, 601.73, 430.1, 751.8]}]}
+{"frame_index": 403, "video_time_s": 13.447, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6769, "bbox_xyxy": [146.19, 597.42, 437.62, 749.41]}]}
+{"frame_index": 404, "video_time_s": 13.48, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5934, "bbox_xyxy": [150.97, 594.13, 443.76, 745.0]}]}
+{"frame_index": 405, "video_time_s": 13.514, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6494, "bbox_xyxy": [138.73, 592.65, 414.06, 735.58]}]}
+{"frame_index": 406, "video_time_s": 13.547, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6812, "bbox_xyxy": [133.43, 587.68, 401.61, 728.61]}]}
+{"frame_index": 407, "video_time_s": 13.58, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6912, "bbox_xyxy": [140.66, 581.73, 397.53, 717.63]}]}
+{"frame_index": 408, "video_time_s": 13.614, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6851, "bbox_xyxy": [142.52, 574.48, 401.86, 713.24]}]}
+{"frame_index": 409, "video_time_s": 13.647, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6974, "bbox_xyxy": [145.39, 569.81, 404.27, 709.69]}]}
+{"frame_index": 410, "video_time_s": 13.68, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6889, "bbox_xyxy": [147.84, 570.18, 409.97, 713.69]}]}
+{"frame_index": 411, "video_time_s": 13.714, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6255, "bbox_xyxy": [150.94, 570.94, 413.82, 717.15]}]}
+{"frame_index": 412, "video_time_s": 13.747, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6431, "bbox_xyxy": [153.44, 571.01, 415.46, 719.1]}]}
+{"frame_index": 413, "video_time_s": 13.78, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6277, "bbox_xyxy": [161.64, 572.5, 409.51, 713.95]}]}
+{"frame_index": 414, "video_time_s": 13.814, "detections": [{"track_id": 69, "cls": 0, "conf": 0.567, "bbox_xyxy": [165.43, 573.44, 401.41, 708.83]}]}
+{"frame_index": 415, "video_time_s": 13.847, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5062, "bbox_xyxy": [167.4, 573.72, 397.13, 706.1]}]}
+{"frame_index": 416, "video_time_s": 13.881, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4845, "bbox_xyxy": [168.2, 572.94, 394.99, 704.03]}]}
+{"frame_index": 417, "video_time_s": 13.914, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5413, "bbox_xyxy": [164.8, 572.38, 387.77, 702.44]}]}
+{"frame_index": 418, "video_time_s": 13.947, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5492, "bbox_xyxy": [161.87, 569.55, 386.26, 701.96]}]}
+{"frame_index": 419, "video_time_s": 13.981, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6573, "bbox_xyxy": [161.09, 570.67, 384.02, 703.87]}]}
+{"frame_index": 420, "video_time_s": 14.014, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5629, "bbox_xyxy": [170.2, 581.51, 377.59, 704.64]}]}
+{"frame_index": 421, "video_time_s": 14.047, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5196, "bbox_xyxy": [191.33, 588.64, 394.3, 704.85]}]}
+{"frame_index": 422, "video_time_s": 14.081, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5032, "bbox_xyxy": [199.23, 594.8, 399.64, 704.53]}, {"track_id": 99, "cls": 0, "conf": 0.4461, "bbox_xyxy": [173.13, 601.02, 366.87, 690.52]}]}
+{"frame_index": 423, "video_time_s": 14.114, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4793, "bbox_xyxy": [203.82, 596.99, 407.35, 704.18]}, {"track_id": 99, "cls": 0, "conf": 0.3038, "bbox_xyxy": [174.95, 602.61, 365.12, 690.41]}]}
+{"frame_index": 424, "video_time_s": 14.147, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5147, "bbox_xyxy": [204.6, 596.74, 414.12, 703.69]}, {"track_id": 99, "cls": 0, "conf": 0.3317, "bbox_xyxy": [175.85, 602.75, 362.73, 689.1]}]}
+{"frame_index": 425, "video_time_s": 14.181, "detections": [{"track_id": 69, "cls": 0, "conf": 0.456, "bbox_xyxy": [201.72, 593.31, 423.73, 705.16]}]}
+{"frame_index": 426, "video_time_s": 14.214, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4472, "bbox_xyxy": [197.36, 589.82, 428.42, 705.05]}]}
+{"frame_index": 427, "video_time_s": 14.248, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4261, "bbox_xyxy": [194.05, 587.6, 431.84, 705.48]}]}
+{"frame_index": 428, "video_time_s": 14.281, "detections": [{"track_id": 69, "cls": 0, "conf": 0.43, "bbox_xyxy": [194.23, 586.37, 434.51, 704.84]}]}
+{"frame_index": 429, "video_time_s": 14.314, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5241, "bbox_xyxy": [192.29, 582.56, 441.72, 705.55]}]}
+{"frame_index": 430, "video_time_s": 14.348, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5049, "bbox_xyxy": [180.51, 577.57, 443.94, 707.0]}]}
+{"frame_index": 431, "video_time_s": 14.381, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4707, "bbox_xyxy": [194.87, 580.31, 453.24, 706.28]}]}
+{"frame_index": 432, "video_time_s": 14.414, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5128, "bbox_xyxy": [198.89, 582.63, 459.11, 707.65]}]}
+{"frame_index": 433, "video_time_s": 14.448, "detections": [{"track_id": 69, "cls": 0, "conf": 0.501, "bbox_xyxy": [198.88, 585.02, 454.58, 708.37]}]}
+{"frame_index": 434, "video_time_s": 14.481, "detections": [{"track_id": 69, "cls": 0, "conf": 0.574, "bbox_xyxy": [195.96, 585.84, 446.84, 708.26]}]}
+{"frame_index": 435, "video_time_s": 14.514, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5491, "bbox_xyxy": [198.48, 587.22, 442.03, 707.08]}]}
+{"frame_index": 436, "video_time_s": 14.548, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5459, "bbox_xyxy": [200.62, 587.53, 440.12, 706.71]}]}
+{"frame_index": 437, "video_time_s": 14.581, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5274, "bbox_xyxy": [202.06, 587.4, 439.98, 707.16]}]}
+{"frame_index": 438, "video_time_s": 14.615, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5264, "bbox_xyxy": [203.68, 588.49, 436.44, 706.74]}]}
+{"frame_index": 439, "video_time_s": 14.648, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5141, "bbox_xyxy": [203.45, 589.05, 431.69, 706.37]}]}
+{"frame_index": 440, "video_time_s": 14.681, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3983, "bbox_xyxy": [202.26, 587.83, 425.17, 703.91]}]}
+{"frame_index": 441, "video_time_s": 14.715, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4808, "bbox_xyxy": [198.59, 587.52, 430.14, 709.93]}]}
+{"frame_index": 442, "video_time_s": 14.748, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4541, "bbox_xyxy": [205.0, 589.18, 424.35, 705.64]}]}
+{"frame_index": 443, "video_time_s": 14.781, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4792, "bbox_xyxy": [204.73, 588.97, 415.95, 702.3]}]}
+{"frame_index": 444, "video_time_s": 14.815, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4866, "bbox_xyxy": [203.45, 588.25, 403.75, 697.2]}]}
+{"frame_index": 445, "video_time_s": 14.848, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5574, "bbox_xyxy": [197.89, 584.08, 397.39, 695.28]}]}
+{"frame_index": 446, "video_time_s": 14.882, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6082, "bbox_xyxy": [191.18, 574.59, 401.33, 695.15]}]}
+{"frame_index": 447, "video_time_s": 14.915, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5227, "bbox_xyxy": [188.29, 567.75, 401.59, 693.74]}]}
+{"frame_index": 448, "video_time_s": 14.948, "detections": [{"track_id": 69, "cls": 0, "conf": 0.506, "bbox_xyxy": [188.44, 564.93, 398.66, 692.58]}]}
+{"frame_index": 449, "video_time_s": 14.982, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4362, "bbox_xyxy": [206.38, 565.02, 430.89, 701.7]}]}
+{"frame_index": 450, "video_time_s": 15.015, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3821, "bbox_xyxy": [214.22, 567.1, 432.35, 698.9]}]}
+{"frame_index": 451, "video_time_s": 15.048, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4818, "bbox_xyxy": [221.55, 573.71, 427.9, 696.43]}]}
+{"frame_index": 452, "video_time_s": 15.082, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4415, "bbox_xyxy": [222.39, 575.35, 424.51, 693.71]}, {"track_id": 104, "cls": 0, "conf": 0.3617, "bbox_xyxy": [212.16, 575.43, 450.31, 701.48]}]}
+{"frame_index": 453, "video_time_s": 15.115, "detections": [{"track_id": 69, "cls": 1, "conf": 0.416, "bbox_xyxy": [215.27, 571.56, 427.73, 695.28]}, {"track_id": 104, "cls": 0, "conf": 0.4487, "bbox_xyxy": [199.79, 571.44, 449.36, 703.87]}]}
+{"frame_index": 454, "video_time_s": 15.148, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4471, "bbox_xyxy": [207.75, 567.39, 431.54, 698.03]}, {"track_id": 104, "cls": 0, "conf": 0.4242, "bbox_xyxy": [190.55, 566.47, 453.63, 706.64]}]}
+{"frame_index": 455, "video_time_s": 15.182, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4534, "bbox_xyxy": [202.38, 562.63, 431.63, 696.95]}, {"track_id": 104, "cls": 0, "conf": 0.3436, "bbox_xyxy": [185.96, 561.75, 451.02, 703.87]}]}
+{"frame_index": 456, "video_time_s": 15.215, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4095, "bbox_xyxy": [201.33, 559.9, 431.99, 695.09]}, {"track_id": 104, "cls": 0, "conf": 0.4457, "bbox_xyxy": [188.65, 561.44, 448.48, 701.6]}]}
+{"frame_index": 457, "video_time_s": 15.249, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4781, "bbox_xyxy": [208.46, 561.88, 429.14, 690.08]}, {"track_id": 104, "cls": 0, "conf": 0.4188, "bbox_xyxy": [191.75, 560.98, 443.81, 697.72]}]}
+{"frame_index": 458, "video_time_s": 15.282, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5353, "bbox_xyxy": [215.62, 566.54, 433.69, 691.46]}, {"track_id": 104, "cls": 0, "conf": 0.3687, "bbox_xyxy": [194.37, 563.28, 446.65, 700.83]}]}
+{"frame_index": 459, "video_time_s": 15.315, "detections": [{"track_id": 104, "cls": 0, "conf": 0.5728, "bbox_xyxy": [201.67, 567.6, 452.46, 704.44]}]}
+{"frame_index": 460, "video_time_s": 15.349, "detections": [{"track_id": 104, "cls": 0, "conf": 0.6393, "bbox_xyxy": [206.38, 573.57, 457.59, 710.35]}]}
+{"frame_index": 461, "video_time_s": 15.382, "detections": [{"track_id": 104, "cls": 0, "conf": 0.6477, "bbox_xyxy": [203.48, 574.58, 465.16, 717.19]}]}
+{"frame_index": 462, "video_time_s": 15.415, "detections": [{"track_id": 104, "cls": 0, "conf": 0.6591, "bbox_xyxy": [196.76, 577.51, 443.48, 712.46]}]}
+{"frame_index": 463, "video_time_s": 15.449, "detections": [{"track_id": 104, "cls": 0, "conf": 0.6355, "bbox_xyxy": [192.62, 576.16, 431.49, 707.28]}]}
+{"frame_index": 464, "video_time_s": 15.482, "detections": [{"track_id": 104, "cls": 0, "conf": 0.6149, "bbox_xyxy": [190.09, 574.0, 427.79, 704.98]}]}
+{"frame_index": 465, "video_time_s": 15.515, "detections": [{"track_id": 104, "cls": 0, "conf": 0.6023, "bbox_xyxy": [190.59, 569.72, 430.57, 702.97]}]}
+{"frame_index": 466, "video_time_s": 15.549, "detections": [{"track_id": 104, "cls": 0, "conf": 0.521, "bbox_xyxy": [184.17, 562.87, 422.6, 697.61]}]}
+{"frame_index": 467, "video_time_s": 15.582, "detections": [{"track_id": 104, "cls": 1, "conf": 0.4028, "bbox_xyxy": [183.47, 558.22, 432.71, 700.28]}, {"track_id": 69, "cls": 0, "conf": 0.4107, "bbox_xyxy": [188.25, 555.33, 443.23, 704.19]}]}
+{"frame_index": 468, "video_time_s": 15.616, "detections": [{"track_id": 104, "cls": 1, "conf": 0.5139, "bbox_xyxy": [180.13, 549.93, 443.06, 701.92]}, {"track_id": 69, "cls": 0, "conf": 0.3311, "bbox_xyxy": [183.95, 548.41, 446.89, 705.59]}]}
+{"frame_index": 469, "video_time_s": 15.649, "detections": [{"track_id": 69, "cls": 1, "conf": 0.6063, "bbox_xyxy": [182.42, 545.21, 445.31, 705.83]}]}
+{"frame_index": 470, "video_time_s": 15.682, "detections": [{"track_id": 69, "cls": 1, "conf": 0.5982, "bbox_xyxy": [181.71, 543.66, 441.83, 705.43]}]}
+{"frame_index": 471, "video_time_s": 15.716, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4608, "bbox_xyxy": [181.14, 543.42, 435.76, 703.22]}]}
+{"frame_index": 472, "video_time_s": 15.749, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4566, "bbox_xyxy": [177.16, 538.55, 430.11, 699.09]}, {"track_id": 105, "cls": 1, "conf": 0.3563, "bbox_xyxy": [193.67, 538.01, 412.96, 694.94]}]}
+{"frame_index": 473, "video_time_s": 15.782, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3591, "bbox_xyxy": [174.03, 535.45, 425.32, 696.59]}, {"track_id": 105, "cls": 1, "conf": 0.4423, "bbox_xyxy": [191.1, 539.26, 405.63, 692.54]}]}
+{"frame_index": 474, "video_time_s": 15.816, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4309, "bbox_xyxy": [170.65, 530.21, 419.53, 690.79]}]}
+{"frame_index": 475, "video_time_s": 15.849, "detections": [{"track_id": 105, "cls": 1, "conf": 0.5571, "bbox_xyxy": [182.2, 538.52, 402.38, 695.64]}]}
+{"frame_index": 476, "video_time_s": 15.883, "detections": [{"track_id": 105, "cls": 1, "conf": 0.5237, "bbox_xyxy": [179.12, 537.11, 394.3, 689.92]}]}
+{"frame_index": 477, "video_time_s": 15.916, "detections": [{"track_id": 105, "cls": 1, "conf": 0.5778, "bbox_xyxy": [175.77, 540.51, 381.27, 685.64]}]}
+{"frame_index": 478, "video_time_s": 15.949, "detections": [{"track_id": 105, "cls": 1, "conf": 0.5484, "bbox_xyxy": [168.77, 546.63, 367.24, 685.89]}]}
+{"frame_index": 479, "video_time_s": 15.983, "detections": [{"track_id": 105, "cls": 1, "conf": 0.4331, "bbox_xyxy": [166.64, 555.7, 354.47, 685.39]}, {"track_id": 69, "cls": 0, "conf": 0.3596, "bbox_xyxy": [154.76, 554.85, 375.57, 695.32]}]}
+{"frame_index": 480, "video_time_s": 16.016, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4737, "bbox_xyxy": [154.51, 561.63, 374.42, 699.34]}]}
+{"frame_index": 481, "video_time_s": 16.049, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5691, "bbox_xyxy": [155.82, 570.36, 371.64, 701.91]}]}
+{"frame_index": 482, "video_time_s": 16.083, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4888, "bbox_xyxy": [154.21, 578.22, 369.7, 706.17]}]}
+{"frame_index": 483, "video_time_s": 16.116, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4349, "bbox_xyxy": [159.4, 591.52, 364.24, 708.07]}]}
+{"frame_index": 484, "video_time_s": 16.149, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3209, "bbox_xyxy": [165.06, 599.65, 356.17, 703.55]}]}
+{"frame_index": 485, "video_time_s": 16.183, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4116, "bbox_xyxy": [199.13, 604.23, 380.32, 701.44]}]}
+{"frame_index": 486, "video_time_s": 16.216, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4325, "bbox_xyxy": [218.31, 609.42, 387.88, 698.38]}]}
+{"frame_index": 487, "video_time_s": 16.25, "detections": [{"track_id": 69, "cls": 0, "conf": 0.427, "bbox_xyxy": [222.55, 606.81, 398.49, 697.72]}]}
+{"frame_index": 488, "video_time_s": 16.283, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4603, "bbox_xyxy": [217.99, 603.34, 406.58, 700.01]}]}
+{"frame_index": 489, "video_time_s": 16.316, "detections": [{"track_id": 69, "cls": 0, "conf": 0.497, "bbox_xyxy": [218.96, 603.14, 412.5, 701.82]}]}
+{"frame_index": 490, "video_time_s": 16.35, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5634, "bbox_xyxy": [211.22, 599.84, 418.23, 705.22]}]}
+{"frame_index": 491, "video_time_s": 16.383, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5326, "bbox_xyxy": [212.92, 598.4, 424.82, 706.47]}]}
+{"frame_index": 492, "video_time_s": 16.416, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6199, "bbox_xyxy": [225.16, 602.15, 429.42, 706.3]}]}
+{"frame_index": 493, "video_time_s": 16.45, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6534, "bbox_xyxy": [232.18, 603.01, 435.86, 707.44]}]}
+{"frame_index": 494, "video_time_s": 16.483, "detections": [{"track_id": 69, "cls": 0, "conf": 0.663, "bbox_xyxy": [236.05, 602.94, 440.56, 708.49]}]}
+{"frame_index": 495, "video_time_s": 16.517, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6665, "bbox_xyxy": [236.74, 602.29, 442.44, 709.22]}]}
+{"frame_index": 496, "video_time_s": 16.55, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6628, "bbox_xyxy": [236.87, 600.92, 444.52, 709.91]}]}
+{"frame_index": 497, "video_time_s": 16.583, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6128, "bbox_xyxy": [236.11, 598.73, 449.51, 711.95]}]}
+{"frame_index": 498, "video_time_s": 16.617, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5788, "bbox_xyxy": [240.73, 596.53, 456.15, 712.24]}]}
+{"frame_index": 499, "video_time_s": 16.65, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6382, "bbox_xyxy": [248.36, 594.54, 461.42, 710.36]}]}
+{"frame_index": 500, "video_time_s": 16.683, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5897, "bbox_xyxy": [255.14, 592.8, 466.56, 708.67]}]}
+{"frame_index": 501, "video_time_s": 16.717, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5583, "bbox_xyxy": [260.97, 591.03, 470.14, 706.14]}]}
+{"frame_index": 502, "video_time_s": 16.75, "detections": [{"track_id": 69, "cls": 0, "conf": 0.483, "bbox_xyxy": [255.5, 587.22, 471.86, 706.64]}]}
+{"frame_index": 503, "video_time_s": 16.783, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5406, "bbox_xyxy": [259.26, 586.69, 471.13, 703.29]}]}
+{"frame_index": 504, "video_time_s": 16.817, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5749, "bbox_xyxy": [247.82, 583.02, 469.89, 704.66]}]}
+{"frame_index": 505, "video_time_s": 16.85, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6433, "bbox_xyxy": [239.99, 580.49, 467.66, 704.52]}]}
+{"frame_index": 506, "video_time_s": 16.884, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6245, "bbox_xyxy": [246.01, 576.96, 476.89, 702.91]}]}
+{"frame_index": 507, "video_time_s": 16.917, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5645, "bbox_xyxy": [244.53, 572.21, 478.35, 700.06]}]}
+{"frame_index": 508, "video_time_s": 16.95, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5589, "bbox_xyxy": [236.25, 569.67, 473.46, 699.06]}]}
+{"frame_index": 509, "video_time_s": 16.984, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5793, "bbox_xyxy": [227.46, 567.01, 469.32, 698.04]}]}
+{"frame_index": 510, "video_time_s": 17.017, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6055, "bbox_xyxy": [239.52, 566.94, 476.19, 695.75]}]}
+{"frame_index": 511, "video_time_s": 17.05, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5699, "bbox_xyxy": [239.21, 568.52, 470.37, 693.05]}]}
+{"frame_index": 512, "video_time_s": 17.084, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6429, "bbox_xyxy": [248.53, 569.28, 475.28, 691.87]}]}
+{"frame_index": 513, "video_time_s": 17.117, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6621, "bbox_xyxy": [253.37, 569.27, 478.99, 691.76]}]}
+{"frame_index": 514, "video_time_s": 17.15, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6703, "bbox_xyxy": [256.16, 570.07, 479.28, 692.18]}]}
+{"frame_index": 515, "video_time_s": 17.184, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6989, "bbox_xyxy": [259.34, 571.33, 478.72, 692.1]}]}
+{"frame_index": 516, "video_time_s": 17.217, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6859, "bbox_xyxy": [260.1, 570.38, 477.43, 690.74]}]}
+{"frame_index": 517, "video_time_s": 17.251, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6768, "bbox_xyxy": [259.88, 570.83, 475.8, 691.05]}]}
+{"frame_index": 518, "video_time_s": 17.284, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6827, "bbox_xyxy": [259.34, 569.21, 478.26, 692.09]}]}
+{"frame_index": 519, "video_time_s": 17.317, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6746, "bbox_xyxy": [260.59, 570.68, 476.5, 692.29]}]}
+{"frame_index": 520, "video_time_s": 17.351, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6566, "bbox_xyxy": [258.8, 571.4, 476.05, 693.77]}]}
+{"frame_index": 521, "video_time_s": 17.384, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6181, "bbox_xyxy": [249.61, 571.0, 472.93, 696.09]}]}
+{"frame_index": 522, "video_time_s": 17.417, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5645, "bbox_xyxy": [245.47, 571.34, 471.56, 697.31]}]}
+{"frame_index": 523, "video_time_s": 17.451, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5061, "bbox_xyxy": [242.52, 572.83, 470.04, 698.59]}]}
+{"frame_index": 524, "video_time_s": 17.484, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4317, "bbox_xyxy": [247.98, 574.61, 472.85, 699.0]}]}
+{"frame_index": 525, "video_time_s": 17.518, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4818, "bbox_xyxy": [251.34, 577.62, 471.52, 699.08]}, {"track_id": 111, "cls": 0, "conf": 0.5096, "bbox_xyxy": [182.82, 576.57, 480.68, 704.62]}]}
+{"frame_index": 526, "video_time_s": 17.551, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5629, "bbox_xyxy": [259.14, 578.67, 474.5, 697.61]}, {"track_id": 111, "cls": 0, "conf": 0.4584, "bbox_xyxy": [189.17, 576.91, 481.6, 702.59]}]}
+{"frame_index": 527, "video_time_s": 17.584, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5622, "bbox_xyxy": [260.19, 580.16, 476.04, 699.4]}, {"track_id": 111, "cls": 0, "conf": 0.4205, "bbox_xyxy": [189.79, 577.13, 481.35, 702.37]}]}
+{"frame_index": 528, "video_time_s": 17.618, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5809, "bbox_xyxy": [261.22, 580.01, 477.63, 699.67]}, {"track_id": 111, "cls": 0, "conf": 0.4296, "bbox_xyxy": [191.98, 577.31, 481.15, 701.35]}]}
+{"frame_index": 529, "video_time_s": 17.651, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5761, "bbox_xyxy": [261.39, 580.41, 477.12, 699.53]}, {"track_id": 111, "cls": 0, "conf": 0.4816, "bbox_xyxy": [191.18, 577.4, 478.8, 700.46]}]}
+{"frame_index": 530, "video_time_s": 17.684, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5915, "bbox_xyxy": [267.2, 579.39, 478.26, 696.1]}, {"track_id": 111, "cls": 0, "conf": 0.4725, "bbox_xyxy": [189.14, 577.06, 478.4, 700.49]}]}
+{"frame_index": 531, "video_time_s": 17.718, "detections": [{"track_id": 69, "cls": 0, "conf": 0.603, "bbox_xyxy": [271.68, 579.83, 478.89, 694.53]}, {"track_id": 111, "cls": 0, "conf": 0.4343, "bbox_xyxy": [191.12, 577.64, 478.08, 699.58]}]}
+{"frame_index": 532, "video_time_s": 17.751, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5939, "bbox_xyxy": [273.58, 579.75, 479.23, 693.55]}, {"track_id": 111, "cls": 0, "conf": 0.4206, "bbox_xyxy": [197.29, 577.68, 480.38, 697.61]}]}
+{"frame_index": 533, "video_time_s": 17.784, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5937, "bbox_xyxy": [273.18, 579.71, 478.27, 693.16]}, {"track_id": 111, "cls": 0, "conf": 0.4148, "bbox_xyxy": [201.55, 577.05, 484.14, 696.66]}]}
+{"frame_index": 534, "video_time_s": 17.818, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6185, "bbox_xyxy": [272.77, 578.67, 476.73, 691.33]}]}
+{"frame_index": 535, "video_time_s": 17.851, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6004, "bbox_xyxy": [270.44, 576.84, 473.59, 689.18]}]}
+{"frame_index": 536, "video_time_s": 17.885, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5808, "bbox_xyxy": [270.89, 575.84, 470.99, 686.68]}]}
+{"frame_index": 537, "video_time_s": 17.918, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5588, "bbox_xyxy": [267.66, 574.68, 471.91, 688.29]}]}
+{"frame_index": 538, "video_time_s": 17.951, "detections": [{"track_id": 69, "cls": 0, "conf": 0.55, "bbox_xyxy": [268.52, 575.37, 470.46, 688.0]}]}
+{"frame_index": 539, "video_time_s": 17.985, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5191, "bbox_xyxy": [269.84, 577.84, 468.42, 688.85]}, {"track_id": 111, "cls": 0, "conf": 0.2512, "bbox_xyxy": [203.93, 577.09, 482.01, 695.49]}]}
+{"frame_index": 540, "video_time_s": 18.018, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5224, "bbox_xyxy": [271.18, 579.43, 466.0, 688.72]}]}
+{"frame_index": 541, "video_time_s": 18.051, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5631, "bbox_xyxy": [271.3, 579.19, 467.81, 689.64]}, {"track_id": 111, "cls": 0, "conf": 0.4147, "bbox_xyxy": [199.1, 576.85, 479.06, 695.92]}]}
+{"frame_index": 542, "video_time_s": 18.085, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5678, "bbox_xyxy": [272.31, 578.87, 468.41, 689.11]}, {"track_id": 111, "cls": 0, "conf": 0.3947, "bbox_xyxy": [200.99, 576.78, 481.13, 695.87]}]}
+{"frame_index": 543, "video_time_s": 18.118, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5877, "bbox_xyxy": [272.53, 578.1, 468.3, 688.2]}, {"track_id": 111, "cls": 0, "conf": 0.4236, "bbox_xyxy": [200.73, 576.32, 480.55, 695.0]}]}
+{"frame_index": 544, "video_time_s": 18.151, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5906, "bbox_xyxy": [274.12, 579.01, 469.33, 688.74]}, {"track_id": 111, "cls": 0, "conf": 0.4107, "bbox_xyxy": [198.68, 576.49, 479.66, 695.13]}]}
+{"frame_index": 545, "video_time_s": 18.185, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5568, "bbox_xyxy": [273.07, 577.85, 472.44, 690.4]}, {"track_id": 111, "cls": 0, "conf": 0.4271, "bbox_xyxy": [195.72, 575.97, 480.38, 695.81]}]}
+{"frame_index": 546, "video_time_s": 18.218, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5683, "bbox_xyxy": [274.19, 579.0, 472.19, 690.97]}, {"track_id": 111, "cls": 0, "conf": 0.4626, "bbox_xyxy": [194.75, 576.62, 478.52, 695.64]}]}
+{"frame_index": 547, "video_time_s": 18.252, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5537, "bbox_xyxy": [273.51, 579.22, 472.99, 692.17]}, {"track_id": 111, "cls": 0, "conf": 0.5433, "bbox_xyxy": [194.25, 577.21, 480.1, 696.88]}]}
+{"frame_index": 548, "video_time_s": 18.285, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4996, "bbox_xyxy": [272.88, 579.55, 474.46, 693.61]}, {"track_id": 111, "cls": 0, "conf": 0.574, "bbox_xyxy": [193.86, 577.59, 482.65, 698.27]}]}
+{"frame_index": 549, "video_time_s": 18.318, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5326, "bbox_xyxy": [274.4, 582.05, 472.64, 693.71]}, {"track_id": 111, "cls": 0, "conf": 0.5295, "bbox_xyxy": [194.76, 578.03, 483.71, 698.44]}]}
+{"frame_index": 550, "video_time_s": 18.352, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5429, "bbox_xyxy": [277.26, 587.64, 468.12, 693.67]}, {"track_id": 111, "cls": 0, "conf": 0.4758, "bbox_xyxy": [193.43, 578.01, 486.82, 700.24]}]}
+{"frame_index": 551, "video_time_s": 18.385, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5205, "bbox_xyxy": [278.56, 591.15, 466.99, 694.44]}, {"track_id": 111, "cls": 0, "conf": 0.4575, "bbox_xyxy": [199.76, 584.34, 480.72, 700.58]}]}
+{"frame_index": 552, "video_time_s": 18.418, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5608, "bbox_xyxy": [270.63, 591.39, 466.62, 698.04]}, {"track_id": 111, "cls": 0, "conf": 0.4484, "bbox_xyxy": [194.84, 586.5, 481.97, 705.16]}]}
+{"frame_index": 553, "video_time_s": 18.452, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5794, "bbox_xyxy": [269.27, 593.26, 466.55, 699.55]}, {"track_id": 111, "cls": 0, "conf": 0.343, "bbox_xyxy": [195.37, 588.3, 484.71, 707.87]}]}
+{"frame_index": 554, "video_time_s": 18.485, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6, "bbox_xyxy": [273.6, 596.1, 466.38, 699.06]}]}
+{"frame_index": 555, "video_time_s": 18.518, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6093, "bbox_xyxy": [269.96, 595.71, 468.33, 701.11]}]}
+{"frame_index": 556, "video_time_s": 18.552, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6417, "bbox_xyxy": [274.45, 597.78, 469.94, 700.96]}]}
+{"frame_index": 557, "video_time_s": 18.585, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6283, "bbox_xyxy": [276.35, 597.57, 473.74, 701.01]}]}
+{"frame_index": 558, "video_time_s": 18.619, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6249, "bbox_xyxy": [279.71, 597.98, 476.15, 700.33]}]}
+{"frame_index": 559, "video_time_s": 18.652, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6281, "bbox_xyxy": [281.7, 597.83, 478.94, 700.13]}]}
+{"frame_index": 560, "video_time_s": 18.685, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6249, "bbox_xyxy": [278.03, 597.1, 478.67, 700.35]}]}
+{"frame_index": 561, "video_time_s": 18.719, "detections": [{"track_id": 69, "cls": 0, "conf": 0.605, "bbox_xyxy": [277.17, 596.61, 479.54, 700.02]}]}
+{"frame_index": 562, "video_time_s": 18.752, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6017, "bbox_xyxy": [277.1, 594.62, 483.3, 699.65]}]}
+{"frame_index": 563, "video_time_s": 18.785, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6381, "bbox_xyxy": [280.19, 593.25, 489.17, 699.31]}]}
+{"frame_index": 564, "video_time_s": 18.819, "detections": [{"track_id": 69, "cls": 0, "conf": 0.636, "bbox_xyxy": [285.41, 595.07, 486.88, 696.37]}]}
+{"frame_index": 565, "video_time_s": 18.852, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6456, "bbox_xyxy": [287.22, 592.37, 487.83, 692.43]}]}
+{"frame_index": 566, "video_time_s": 18.886, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6262, "bbox_xyxy": [287.94, 591.33, 489.96, 691.49]}]}
+{"frame_index": 567, "video_time_s": 18.919, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6235, "bbox_xyxy": [289.44, 590.59, 489.98, 689.11]}]}
+{"frame_index": 568, "video_time_s": 18.952, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6084, "bbox_xyxy": [293.16, 591.94, 487.04, 685.77]}]}
+{"frame_index": 569, "video_time_s": 18.986, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6011, "bbox_xyxy": [293.38, 590.24, 491.67, 685.41]}]}
+{"frame_index": 570, "video_time_s": 19.019, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6068, "bbox_xyxy": [289.67, 588.0, 500.04, 688.94]}]}
+{"frame_index": 571, "video_time_s": 19.052, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5804, "bbox_xyxy": [290.31, 590.75, 499.9, 690.85]}]}
+{"frame_index": 572, "video_time_s": 19.086, "detections": [{"track_id": 69, "cls": 0, "conf": 0.579, "bbox_xyxy": [293.55, 594.68, 498.42, 691.7]}]}
+{"frame_index": 573, "video_time_s": 19.119, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5586, "bbox_xyxy": [294.15, 597.29, 498.3, 693.32]}]}
+{"frame_index": 574, "video_time_s": 19.152, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5822, "bbox_xyxy": [285.98, 596.97, 504.22, 699.63]}]}
+{"frame_index": 575, "video_time_s": 19.186, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6227, "bbox_xyxy": [281.48, 598.15, 503.66, 702.52]}]}
+{"frame_index": 576, "video_time_s": 19.219, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6511, "bbox_xyxy": [278.96, 599.24, 503.99, 704.96]}]}
+{"frame_index": 577, "video_time_s": 19.253, "detections": [{"track_id": 69, "cls": 0, "conf": 0.646, "bbox_xyxy": [274.73, 600.63, 501.65, 707.03]}]}
+{"frame_index": 578, "video_time_s": 19.286, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5878, "bbox_xyxy": [270.94, 601.7, 499.17, 708.09]}]}
+{"frame_index": 579, "video_time_s": 19.319, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6343, "bbox_xyxy": [274.94, 603.21, 496.68, 705.99]}]}
+{"frame_index": 580, "video_time_s": 19.353, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6141, "bbox_xyxy": [279.26, 606.68, 492.17, 704.51]}]}
+{"frame_index": 581, "video_time_s": 19.386, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6068, "bbox_xyxy": [282.69, 609.46, 489.19, 703.38]}]}
+{"frame_index": 582, "video_time_s": 19.419, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5691, "bbox_xyxy": [284.2, 610.98, 488.69, 703.19]}]}
+{"frame_index": 583, "video_time_s": 19.453, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5178, "bbox_xyxy": [286.28, 612.35, 488.12, 702.65]}]}
+{"frame_index": 584, "video_time_s": 19.486, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5266, "bbox_xyxy": [276.69, 609.21, 498.99, 708.86]}]}
+{"frame_index": 585, "video_time_s": 19.52, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5365, "bbox_xyxy": [279.69, 609.97, 496.72, 706.98]}]}
+{"frame_index": 586, "video_time_s": 19.553, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6064, "bbox_xyxy": [268.53, 605.82, 505.55, 712.19]}]}
+{"frame_index": 587, "video_time_s": 19.586, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6103, "bbox_xyxy": [265.39, 603.25, 512.66, 715.02]}]}
+{"frame_index": 588, "video_time_s": 19.62, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6011, "bbox_xyxy": [265.76, 602.28, 514.76, 715.51]}]}
+{"frame_index": 589, "video_time_s": 19.653, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5522, "bbox_xyxy": [266.42, 602.1, 518.39, 717.36]}]}
+{"frame_index": 590, "video_time_s": 19.686, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5935, "bbox_xyxy": [267.16, 601.74, 522.39, 719.55]}]}
+{"frame_index": 591, "video_time_s": 19.72, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5575, "bbox_xyxy": [271.0, 601.64, 522.95, 718.94]}]}
+{"frame_index": 592, "video_time_s": 19.753, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5711, "bbox_xyxy": [271.29, 601.98, 521.78, 719.42]}]}
+{"frame_index": 593, "video_time_s": 19.786, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5984, "bbox_xyxy": [272.93, 603.87, 518.51, 719.14]}]}
+{"frame_index": 594, "video_time_s": 19.82, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5271, "bbox_xyxy": [266.67, 601.13, 518.47, 720.16]}]}
+{"frame_index": 595, "video_time_s": 19.853, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5777, "bbox_xyxy": [268.96, 604.04, 517.65, 721.95]}]}
+{"frame_index": 596, "video_time_s": 19.887, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5681, "bbox_xyxy": [271.58, 607.91, 513.15, 722.21]}]}
+{"frame_index": 597, "video_time_s": 19.92, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5577, "bbox_xyxy": [272.64, 609.53, 508.44, 720.65]}]}
+{"frame_index": 598, "video_time_s": 19.953, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5314, "bbox_xyxy": [276.32, 611.09, 504.03, 717.43]}]}
+{"frame_index": 599, "video_time_s": 19.987, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5461, "bbox_xyxy": [275.95, 610.59, 503.26, 716.15]}, {"track_id": 112, "cls": 0, "conf": 0.3312, "bbox_xyxy": [211.17, 608.42, 519.34, 730.22]}]}
+{"frame_index": 600, "video_time_s": 20.02, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4692, "bbox_xyxy": [275.97, 613.33, 496.65, 714.36]}, {"track_id": 112, "cls": 0, "conf": 0.2707, "bbox_xyxy": [212.0, 611.72, 510.76, 729.75]}]}
+{"frame_index": 601, "video_time_s": 20.053, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4838, "bbox_xyxy": [282.16, 613.11, 498.83, 711.93]}, {"track_id": 112, "cls": 0, "conf": 0.4189, "bbox_xyxy": [213.34, 609.68, 501.95, 723.64]}]}
+{"frame_index": 602, "video_time_s": 20.087, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5739, "bbox_xyxy": [286.08, 610.72, 506.1, 711.16]}]}
+{"frame_index": 603, "video_time_s": 20.12, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5676, "bbox_xyxy": [284.88, 608.39, 506.18, 709.51]}]}
+{"frame_index": 604, "video_time_s": 20.153, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5663, "bbox_xyxy": [283.71, 607.14, 506.68, 709.17]}]}
+{"frame_index": 605, "video_time_s": 20.187, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4826, "bbox_xyxy": [281.82, 606.53, 509.12, 710.39]}]}
+{"frame_index": 606, "video_time_s": 20.22, "detections": [{"track_id": 69, "cls": 0, "conf": 0.4272, "bbox_xyxy": [278.17, 607.54, 497.17, 707.35]}, {"track_id": 112, "cls": 0, "conf": 0.5246, "bbox_xyxy": [223.3, 605.37, 505.68, 716.06]}]}
+{"frame_index": 607, "video_time_s": 20.254, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3833, "bbox_xyxy": [271.03, 606.77, 497.15, 709.66]}, {"track_id": 112, "cls": 0, "conf": 0.5145, "bbox_xyxy": [219.97, 605.49, 511.44, 719.04]}]}
+{"frame_index": 608, "video_time_s": 20.287, "detections": [{"track_id": 69, "cls": 0, "conf": 0.54, "bbox_xyxy": [276.92, 609.24, 512.77, 716.24]}, {"track_id": 112, "cls": 0, "conf": 0.2762, "bbox_xyxy": [215.24, 607.63, 521.4, 726.48]}]}
+{"frame_index": 609, "video_time_s": 20.32, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5544, "bbox_xyxy": [281.63, 610.85, 518.55, 718.0]}]}
+{"frame_index": 610, "video_time_s": 20.354, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6097, "bbox_xyxy": [285.11, 611.42, 526.34, 720.66]}]}
+{"frame_index": 611, "video_time_s": 20.387, "detections": [{"track_id": 69, "cls": 0, "conf": 0.6004, "bbox_xyxy": [282.81, 609.77, 534.02, 723.72]}]}
+{"frame_index": 612, "video_time_s": 20.42, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5759, "bbox_xyxy": [277.17, 607.24, 536.41, 724.81]}]}
+{"frame_index": 613, "video_time_s": 20.454, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5846, "bbox_xyxy": [277.36, 605.57, 538.06, 723.78]}]}
+{"frame_index": 614, "video_time_s": 20.487, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5806, "bbox_xyxy": [274.78, 604.21, 538.66, 724.07]}]}
+{"frame_index": 615, "video_time_s": 20.521, "detections": [{"track_id": 69, "cls": 0, "conf": 0.5103, "bbox_xyxy": [269.38, 601.01, 534.29, 723.27]}, {"track_id": 112, "cls": 0, "conf": 0.5834, "bbox_xyxy": [216.0, 601.33, 542.36, 729.15]}]}
+{"frame_index": 616, "video_time_s": 20.554, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3553, "bbox_xyxy": [271.36, 601.32, 525.89, 720.44]}, {"track_id": 112, "cls": 0, "conf": 0.573, "bbox_xyxy": [214.17, 597.75, 547.35, 730.38]}]}
+{"frame_index": 617, "video_time_s": 20.587, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3443, "bbox_xyxy": [267.83, 600.54, 516.0, 716.99]}, {"track_id": 112, "cls": 0, "conf": 0.5131, "bbox_xyxy": [214.14, 598.8, 538.56, 728.26]}]}
+{"frame_index": 618, "video_time_s": 20.621, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5012, "bbox_xyxy": [211.83, 597.13, 541.39, 729.29]}]}
+{"frame_index": 619, "video_time_s": 20.654, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5167, "bbox_xyxy": [214.24, 596.43, 541.58, 728.26]}, {"track_id": 69, "cls": 0, "conf": 0.277, "bbox_xyxy": [266.21, 598.88, 513.35, 714.78]}]}
+{"frame_index": 620, "video_time_s": 20.687, "detections": [{"track_id": 112, "cls": 0, "conf": 0.506, "bbox_xyxy": [214.44, 597.14, 535.84, 727.14]}, {"track_id": 69, "cls": 0, "conf": 0.4657, "bbox_xyxy": [266.42, 599.27, 514.5, 716.86]}]}
+{"frame_index": 621, "video_time_s": 20.721, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5189, "bbox_xyxy": [217.17, 598.12, 529.24, 724.24]}, {"track_id": 69, "cls": 0, "conf": 0.4505, "bbox_xyxy": [274.22, 599.41, 510.0, 712.16]}]}
+{"frame_index": 622, "video_time_s": 20.754, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5341, "bbox_xyxy": [218.7, 599.24, 525.67, 723.19]}, {"track_id": 69, "cls": 0, "conf": 0.4772, "bbox_xyxy": [280.2, 599.9, 510.18, 710.52]}]}
+{"frame_index": 623, "video_time_s": 20.787, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5222, "bbox_xyxy": [221.46, 600.48, 525.06, 722.98]}, {"track_id": 69, "cls": 0, "conf": 0.45, "bbox_xyxy": [287.39, 599.37, 519.34, 710.92]}]}
+{"frame_index": 624, "video_time_s": 20.821, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5122, "bbox_xyxy": [223.18, 601.95, 527.28, 724.75]}, {"track_id": 69, "cls": 0, "conf": 0.2943, "bbox_xyxy": [281.16, 602.14, 509.12, 711.07]}]}
+{"frame_index": 625, "video_time_s": 20.854, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5262, "bbox_xyxy": [223.98, 603.57, 532.31, 729.03]}]}
+{"frame_index": 626, "video_time_s": 20.888, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5046, "bbox_xyxy": [219.65, 601.04, 542.82, 734.42]}]}
+{"frame_index": 627, "video_time_s": 20.921, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5281, "bbox_xyxy": [229.54, 603.29, 547.87, 736.26]}]}
+{"frame_index": 628, "video_time_s": 20.954, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5075, "bbox_xyxy": [241.02, 605.47, 548.59, 735.0]}]}
+{"frame_index": 629, "video_time_s": 20.988, "detections": [{"track_id": 112, "cls": 0, "conf": 0.4826, "bbox_xyxy": [243.12, 608.56, 551.95, 740.69]}]}
+{"frame_index": 630, "video_time_s": 21.021, "detections": [{"track_id": 112, "cls": 0, "conf": 0.4931, "bbox_xyxy": [250.76, 609.87, 549.55, 738.97]}]}
+{"frame_index": 631, "video_time_s": 21.054, "detections": [{"track_id": 112, "cls": 0, "conf": 0.3778, "bbox_xyxy": [257.22, 610.43, 546.47, 736.49]}]}
+{"frame_index": 632, "video_time_s": 21.088, "detections": [{"track_id": 112, "cls": 0, "conf": 0.4969, "bbox_xyxy": [258.35, 608.66, 546.3, 735.42]}]}
+{"frame_index": 633, "video_time_s": 21.121, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5363, "bbox_xyxy": [259.71, 607.85, 545.46, 734.78]}]}
+{"frame_index": 634, "video_time_s": 21.154, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5511, "bbox_xyxy": [259.76, 607.96, 542.25, 734.76]}]}
+{"frame_index": 635, "video_time_s": 21.188, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5793, "bbox_xyxy": [258.83, 607.82, 537.49, 733.84]}, {"track_id": 69, "cls": 0, "conf": 0.3883, "bbox_xyxy": [257.74, 615.11, 478.63, 723.25]}]}
+{"frame_index": 636, "video_time_s": 21.221, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5795, "bbox_xyxy": [259.64, 607.69, 534.56, 732.74]}, {"track_id": 69, "cls": 0, "conf": 0.3065, "bbox_xyxy": [257.93, 615.02, 475.86, 723.59]}]}
+{"frame_index": 637, "video_time_s": 21.255, "detections": [{"track_id": 112, "cls": 0, "conf": 0.521, "bbox_xyxy": [258.51, 607.13, 530.79, 731.79]}, {"track_id": 69, "cls": 0, "conf": 0.4971, "bbox_xyxy": [257.0, 614.62, 471.68, 723.64]}]}
+{"frame_index": 638, "video_time_s": 21.288, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5395, "bbox_xyxy": [259.02, 606.94, 524.25, 728.94]}, {"track_id": 69, "cls": 0, "conf": 0.5725, "bbox_xyxy": [259.45, 613.28, 466.61, 719.35]}]}
+{"frame_index": 639, "video_time_s": 21.321, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5648, "bbox_xyxy": [256.33, 606.47, 520.15, 728.46]}, {"track_id": 69, "cls": 0, "conf": 0.4002, "bbox_xyxy": [264.12, 612.53, 464.18, 714.8]}]}
+{"frame_index": 640, "video_time_s": 21.355, "detections": [{"track_id": 112, "cls": 0, "conf": 0.4507, "bbox_xyxy": [255.91, 605.49, 515.59, 725.35]}, {"track_id": 69, "cls": 0, "conf": 0.3648, "bbox_xyxy": [259.63, 610.43, 456.96, 711.8]}]}
+{"frame_index": 641, "video_time_s": 21.388, "detections": [{"track_id": 112, "cls": 0, "conf": 0.4422, "bbox_xyxy": [252.66, 605.67, 508.9, 723.84]}, {"track_id": 69, "cls": 0, "conf": 0.4785, "bbox_xyxy": [257.74, 609.66, 452.17, 709.74]}]}
+{"frame_index": 642, "video_time_s": 21.421, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5222, "bbox_xyxy": [246.05, 604.38, 499.47, 721.63]}, {"track_id": 69, "cls": 0, "conf": 0.4235, "bbox_xyxy": [251.79, 609.88, 445.42, 709.31]}]}
+{"frame_index": 643, "video_time_s": 21.455, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5226, "bbox_xyxy": [241.74, 602.39, 497.28, 720.83]}]}
+{"frame_index": 644, "video_time_s": 21.488, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5005, "bbox_xyxy": [241.39, 602.24, 491.23, 717.74]}]}
+{"frame_index": 645, "video_time_s": 21.521, "detections": [{"track_id": 112, "cls": 0, "conf": 0.4548, "bbox_xyxy": [240.89, 602.06, 486.53, 714.89]}, {"track_id": 69, "cls": 0, "conf": 0.2699, "bbox_xyxy": [240.27, 606.53, 432.26, 704.5]}]}
+{"frame_index": 646, "video_time_s": 21.555, "detections": [{"track_id": 112, "cls": 0, "conf": 0.4633, "bbox_xyxy": [237.93, 600.77, 486.61, 714.64]}, {"track_id": 69, "cls": 0, "conf": 0.3454, "bbox_xyxy": [236.12, 605.74, 429.29, 704.13]}]}
+{"frame_index": 647, "video_time_s": 21.588, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5618, "bbox_xyxy": [238.06, 603.84, 468.64, 708.83]}]}
+{"frame_index": 648, "video_time_s": 21.622, "detections": [{"track_id": 112, "cls": 0, "conf": 0.6259, "bbox_xyxy": [231.16, 601.25, 482.41, 716.17]}, {"track_id": 69, "cls": 0, "conf": 0.496, "bbox_xyxy": [233.39, 604.46, 433.49, 706.51]}]}
+{"frame_index": 649, "video_time_s": 21.655, "detections": [{"track_id": 112, "cls": 0, "conf": 0.3839, "bbox_xyxy": [224.42, 600.19, 486.58, 721.03]}, {"track_id": 69, "cls": 0, "conf": 0.3036, "bbox_xyxy": [232.33, 603.81, 435.63, 707.48]}]}
+{"frame_index": 650, "video_time_s": 21.688, "detections": [{"track_id": 112, "cls": 0, "conf": 0.473, "bbox_xyxy": [222.39, 600.68, 487.44, 723.74]}]}
+{"frame_index": 651, "video_time_s": 21.722, "detections": [{"track_id": 112, "cls": 0, "conf": 0.519, "bbox_xyxy": [222.86, 600.49, 481.22, 721.09]}]}
+{"frame_index": 652, "video_time_s": 21.755, "detections": [{"track_id": 112, "cls": 0, "conf": 0.6038, "bbox_xyxy": [216.23, 600.69, 482.63, 726.35]}]}
+{"frame_index": 653, "video_time_s": 21.788, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5532, "bbox_xyxy": [213.22, 600.54, 485.58, 730.67]}]}
+{"frame_index": 654, "video_time_s": 21.822, "detections": [{"track_id": 112, "cls": 0, "conf": 0.6232, "bbox_xyxy": [208.85, 600.3, 489.25, 736.09]}]}
+{"frame_index": 655, "video_time_s": 21.855, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5994, "bbox_xyxy": [209.5, 600.4, 489.94, 737.54]}]}
+{"frame_index": 656, "video_time_s": 21.889, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5611, "bbox_xyxy": [207.73, 600.96, 485.38, 738.21]}]}
+{"frame_index": 657, "video_time_s": 21.922, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5413, "bbox_xyxy": [205.35, 600.6, 483.29, 739.53]}]}
+{"frame_index": 658, "video_time_s": 21.955, "detections": [{"track_id": 112, "cls": 0, "conf": 0.5143, "bbox_xyxy": [204.93, 599.95, 481.94, 739.81]}]}
+{"frame_index": 659, "video_time_s": 21.989, "detections": [{"track_id": 112, "cls": 0, "conf": 0.493, "bbox_xyxy": [207.9, 598.77, 477.47, 735.4]}]}
+{"frame_index": 660, "video_time_s": 22.022, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3768, "bbox_xyxy": [205.46, 600.33, 441.79, 724.59]}]}
+{"frame_index": 661, "video_time_s": 22.055, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3192, "bbox_xyxy": [213.4, 599.44, 454.2, 725.42]}]}
+{"frame_index": 662, "video_time_s": 22.089, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3332, "bbox_xyxy": [214.51, 598.75, 461.03, 727.39]}]}
+{"frame_index": 663, "video_time_s": 22.122, "detections": []}
+{"frame_index": 664, "video_time_s": 22.155, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3381, "bbox_xyxy": [213.35, 596.85, 473.44, 732.92]}]}
+{"frame_index": 665, "video_time_s": 22.189, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4009, "bbox_xyxy": [217.06, 599.22, 446.1, 719.07]}]}
+{"frame_index": 666, "video_time_s": 22.222, "detections": [{"track_id": 69, "cls": 1, "conf": 0.365, "bbox_xyxy": [221.14, 598.26, 438.48, 711.4]}]}
+{"frame_index": 667, "video_time_s": 22.256, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3785, "bbox_xyxy": [218.35, 595.89, 437.79, 710.49]}]}
+{"frame_index": 668, "video_time_s": 22.289, "detections": [{"track_id": 69, "cls": 0, "conf": 0.3514, "bbox_xyxy": [213.48, 590.83, 464.23, 722.16]}]}
+{"frame_index": 669, "video_time_s": 22.322, "detections": [{"track_id": 69, "cls": 1, "conf": 0.3926, "bbox_xyxy": [217.99, 591.52, 462.52, 718.52]}]}
+{"frame_index": 670, "video_time_s": 22.356, "detections": [{"track_id": 69, "cls": 1, "conf": 0.4105, "bbox_xyxy": [219.17, 591.27, 462.37, 716.88]}, {"track_id": 118, "cls": 0, "conf": 0.3499, "bbox_xyxy": [217.69, 588.45, 475.48, 723.73]}]}

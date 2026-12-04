@@ -1,0 +1,51 @@
+# AquaGuard Default Configuration
+# NOTE: Every value below is an initial engineering baseline to be systematically
+# tuned via sweep replay in Phase P6. None is a final measured or validated target.
+
+detector:
+  kind: ultralytics            # ultralytics | scripted (tests)
+  weights: weights/best.pt
+  imgsz: 640
+  conf: 0.25                   # detector confidence floor (state machine applies class_conf_threshold)
+  device: auto                 # auto | cpu | 0
+  tracker: bytetrack.yaml      # bytetrack.yaml | botsort.yaml
+  vid_stride: 1
+
+state_machine:
+  fusion_mode: class_only      # class_only | motion_only | class_and_motion | class_or_motion
+  class_conf_threshold: 0.45
+  class_window_s: 2.0
+  class_fraction_min: 0.4
+  motion_window_s: 3.0
+  motion_net_travel_max: 0.5   # body lengths over motion_window_s
+  min_window_coverage: 0.7
+  min_track_age_s: 1.0
+  alarm_hold_s: 3.0
+  gap_tolerance_s: 0.5
+  clear_hold_s: 2.0
+  cooldown_s: 30.0
+  relink:
+    enabled: true
+    timeout_s: 3.0
+    radius_bodies: 1.5
+  lost_while_suspicious:
+    enabled: false
+    lost_timeout_s: 2.0
+
+output:
+  dir: outputs
+  save_annotated_video: true
+  save_snapshots: true
+  display_every_n: 3
+
+api:
+  base_url: http://127.0.0.1:8000
+  camera_name: demo-camera
+
+alerts:
+  telegram:
+    enabled: false
+    dry_run: false
+    timeout_s: 10
+    retries: 2
+    queue_size: 20

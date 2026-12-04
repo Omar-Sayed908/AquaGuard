@@ -1,0 +1,14 @@
+# AquaGuard + dashboard. Use Python 3.11 (the project pins were written for it).
+# Core pipeline (same pins as requirements/core.txt)
+ultralytics==8.3.40
+lapx>=0.5.2
+opencv-python==4.10.0.84
+numpy==1.26.4
+pyyaml==6.0.2
+pydantic==2.10.3
+httpx==0.28.1
+# Dashboard
+gradio>=6.0,<7
+plotly>=5.24
+imageio-ffmpeg>=0.5   # bundled ffmpeg so the annotated video plays in the browser
+pandas>=2.2
